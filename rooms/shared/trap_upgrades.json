@@ -1,8 +1,8 @@
 {
   "meta": {
-    "version": "BAL-0019",
-    "exported_at": "2026-11-02",
-    "note": "Прокачка пасток: постійна, купується в лобі за софт (price_soft), у кімнаті діє на пастки, які гравець ставить (числа фіксуються в мить встановлення). Формат як weapon_upgrades: upgrade_types (stat = поле пастки з traps.json або on_hit.<ефект>.<параметр>; op set | add | mul, типово set; назва й опис для UI; item_id = іконка kind=upgrade з items.json), trap_upgrades = рядки рівнів (value = нове значення поля на рівні). Числа й ціни 25.10.2026 перенесено зі старих рівнів 2-3 (ціна рівня поділена між прокачками), до плейтестів"
+    "version": "BAL-0020",
+    "exported_at": "2026-12-02",
+    "note": "Прокачка пасток: постійна, купується в лобі за софт (price_soft), у кімнаті діє на пастки, які гравець ставить (числа фіксуються в мить встановлення). Формат як weapon_upgrades: upgrade_types (stat = поле пастки з traps.json або on_hit.<ефект>.<параметр>; op set | add | mul, типово set; назва й опис для UI; item_id = іконка kind=upgrade з items.json), trap_upgrades = рядки рівнів (value = нове значення поля на рівні). Числа й ціни 25.10.2026 перенесено зі старих рівнів 2-3 (ціна рівня поділена між прокачками), до плейтестів | BAL-0020 (02.12): вогняна решітка під нову базу: струмінь 3/4/5 клітинок (було 2/3/4), горіння 20/25/30 (було 15/20/30)."
   },
   "upgrade_types": [
     {
@@ -428,7 +428,7 @@
       "order": 20,
       "level": 1,
       "price_soft": 600,
-      "value": 2
+      "value": 3
     },
     {
       "id": "fire_grate_jet_length_2",
@@ -437,7 +437,7 @@
       "order": 20,
       "level": 2,
       "price_soft": 900,
-      "value": 3
+      "value": 4
     },
     {
       "id": "fire_grate_jet_length_3",
@@ -446,7 +446,7 @@
       "order": 20,
       "level": 3,
       "price_soft": 1350,
-      "value": 4
+      "value": 5
     },
     {
       "id": "fire_grate_burn_power_1",
@@ -455,7 +455,7 @@
       "order": 30,
       "level": 1,
       "price_soft": 600,
-      "value": 15
+      "value": 20
     },
     {
       "id": "fire_grate_burn_power_2",
@@ -464,7 +464,7 @@
       "order": 30,
       "level": 2,
       "price_soft": 900,
-      "value": 20
+      "value": 25
     },
     {
       "id": "fire_grate_burn_power_3",
