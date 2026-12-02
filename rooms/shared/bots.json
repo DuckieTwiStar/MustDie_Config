@@ -1,8 +1,8 @@
 {
   "meta": {
     "version": "BAL-0020",
-    "exported_at": "2026-11-27",
-    "note": "Боти: зброя з пулу за кімнатою, бюджет на пастки (trap_budget_mult) і на прокачку зброї (upgrade_budget_mult) = ціна зброї кімнати x множник. Гра читає (LoadoutService.rollBot). archetypes: ролі ботів у забігу (BotService, 25.11.2026), рівень «середній гравець»: builder ставить найбільше, shooter основний урон, controller смола/мороз під зонами урону, goalkeeper стоїть біля бази (leash) і ловить проривних. Віспи бот витрачає до нуля; trap_share = охота братися будувати у хвилях. boss_focus (26.11): пріоритет боса за роллю; на останніх 20% маршруту або в люті боса б'ють усі. head_aim (27.11): шанс цілитися в голову (хедшоти), рівень середнього гравця"
+    "exported_at": "2026-12-02",
+    "note": "Боти: зброя з пулу за кімнатою, бюджет на пастки (trap_budget_mult) і на прокачку зброї (upgrade_budget_mult) = ціна зброї кімнати x множник. Гра читає (LoadoutService.rollBot). archetypes: ролі ботів у забігу (BotService, 25.11.2026), рівень «середній гравець»: builder ставить найбільше, shooter основний урон, controller смола/мороз під зонами урону, goalkeeper стоїть біля бази (leash) і ловить проривних. Віспи бот витрачає до нуля; trap_share = охота братися будувати у хвилях. boss_focus (26.11): пріоритет боса за роллю; на останніх 20% маршруту або в люті боса б'ють усі. head_aim (27.11): шанс цілитися в голову (хедшоти), рівень середнього гравця | 02.12: presets — готові набори ботів за кімнатою (unlock_weapon = зброя, що відкриває кімнату): зброя й рівні її прокачок (weapon_upgrades), куплені пастки (traps; default_owned є завжди), рівні прокачок пасток (trap_upgrades). Бот бере набір за вагою (weight); якщо для кімнати наборів нема — старий випадковий вибір із бюджетом. Тест: атрибут State.BotPreset = id набору дає його всім ботам. Набори відповідають моделі прогресу (≈10 забігів/день): гравець, який щойно відкрив кімнату, і той, хто вже трохи прокачався."
   },
   "bots": {
     "weapon_pool_exclude": [
@@ -86,5 +86,166 @@
         "head_aim": 0.3
       }
     }
-  }
+  },
+  "presets": [
+    {
+      "id": "r1_new",
+      "unlock_weapon": "slingshot",
+      "weight": 3,
+      "weapon": "slingshot"
+    },
+    {
+      "id": "r1_slingshot",
+      "unlock_weapon": "slingshot",
+      "weight": 2,
+      "weapon": "slingshot",
+      "weapon_upgrades": {
+        "damage": 1,
+        "attack_interval": 1
+      }
+    },
+    {
+      "id": "r1_fists",
+      "unlock_weapon": "slingshot",
+      "weight": 1,
+      "weapon": "fists",
+      "weapon_upgrades": {
+        "damage": 1,
+        "attack_interval": 1
+      }
+    },
+    {
+      "id": "r2_new",
+      "unlock_weapon": "bow",
+      "weight": 2,
+      "weapon": "bow"
+    },
+    {
+      "id": "r2_bow",
+      "unlock_weapon": "bow",
+      "weight": 3,
+      "weapon": "bow",
+      "weapon_upgrades": {
+        "damage": 1,
+        "attack_interval": 1
+      },
+      "trap_upgrades": {
+        "darts": {
+          "damage": 1
+        }
+      }
+    },
+    {
+      "id": "r2_slingshot",
+      "unlock_weapon": "bow",
+      "weight": 1,
+      "weapon": "slingshot",
+      "weapon_upgrades": {
+        "damage": 2,
+        "attack_interval": 2
+      }
+    },
+    {
+      "id": "r3_new",
+      "unlock_weapon": "shotgun",
+      "weight": 2,
+      "weapon": "shotgun",
+      "trap_upgrades": {
+        "darts": {
+          "damage": 1
+        }
+      }
+    },
+    {
+      "id": "r3_shotgun",
+      "unlock_weapon": "shotgun",
+      "weight": 3,
+      "weapon": "shotgun",
+      "weapon_upgrades": {
+        "damage": 1,
+        "attack_interval": 1
+      },
+      "traps": [
+        "frost_fan"
+      ],
+      "trap_upgrades": {
+        "darts": {
+          "damage": 1
+        }
+      }
+    },
+    {
+      "id": "r3_bow",
+      "unlock_weapon": "shotgun",
+      "weight": 1,
+      "weapon": "bow",
+      "weapon_upgrades": {
+        "damage": 2,
+        "attack_interval": 2
+      },
+      "trap_upgrades": {
+        "darts": {
+          "damage": 1,
+          "cooldown": 1
+        }
+      }
+    },
+    {
+      "id": "r4_new",
+      "unlock_weapon": "tommy",
+      "weight": 2,
+      "weapon": "tommy",
+      "traps": [
+        "frost_fan"
+      ],
+      "trap_upgrades": {
+        "darts": {
+          "damage": 1
+        }
+      }
+    },
+    {
+      "id": "r4_tommy",
+      "unlock_weapon": "tommy",
+      "weight": 3,
+      "weapon": "tommy",
+      "weapon_upgrades": {
+        "damage": 2,
+        "attack_interval": 1,
+        "stability": 1
+      },
+      "traps": [
+        "frost_fan",
+        "fire_grate"
+      ],
+      "trap_upgrades": {
+        "tar": {
+          "slow": 1
+        },
+        "darts": {
+          "damage": 2,
+          "cooldown": 1
+        }
+      }
+    },
+    {
+      "id": "r4_shotgun",
+      "unlock_weapon": "tommy",
+      "weight": 1,
+      "weapon": "shotgun",
+      "weapon_upgrades": {
+        "damage": 2,
+        "attack_interval": 2
+      },
+      "traps": [
+        "frost_fan"
+      ],
+      "trap_upgrades": {
+        "darts": {
+          "damage": 1,
+          "cooldown": 1
+        }
+      }
+    }
+  ]
 }

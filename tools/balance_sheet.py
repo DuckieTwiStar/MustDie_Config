@@ -30,6 +30,7 @@ for _f, _k, _t, _s in [
     ("rooms/shared/rules.json", "debug", "kv", "debug"),
     ("rooms/shared/run_rewards.json", "run_rewards", "kv", "run_rewards"),
     ("rooms/shared/bots.json", "bots", "kv", "bots"),
+    ("rooms/shared/bots.json", "presets", "table", "bot_presets"),
     ("rooms/shared/enemies.json", "enemies", "table", "enemies"),
     ("rooms/shared/weapons.json", "defaults", "kv", "weapons_defaults"),
     ("rooms/shared/weapons.json", "weapons", "table", "weapons"),

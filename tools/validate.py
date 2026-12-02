@@ -1112,6 +1112,91 @@ def check_bot_archetypes(path, bots, traps):
                     err(path, f"{where}.traps.{tid}: вага 0..100")
 
 
+def check_bot_presets(path, presets, weapons, traps, weapon_ups, trap_ups, room_unlocks):
+    """presets (bots.json): готові набори ботів для кімнати, яку відкриває unlock_weapon. Гра: LoadoutService.rollBot."""
+    if presets is None:
+        return
+    if not isinstance(presets, list):
+        err(path, "presets: масив наборів")
+        return
+    w_ids = {w.get("id") for w in weapons if isinstance(w, dict)}
+    t_by = {t.get("id"): t for t in traps if isinstance(t, dict)}
+    w_max, t_max = {}, {}
+    for r in weapon_ups or []:
+        if isinstance(r, dict):
+            k = (r.get("weapon_id"), r.get("upgrade"))
+            w_max[k] = max(w_max.get(k, 0), r.get("level", 0))
+    for r in trap_ups or []:
+        if isinstance(r, dict):
+            k = (r.get("trap_id"), r.get("upgrade"))
+            t_max[k] = max(t_max.get(k, 0), r.get("level", 0))
+    unlocks = {wid for _, wid in room_unlocks}
+    seen, weight_by = set(), {}
+    allowed = {"id", "unlock_weapon", "weight", "weapon", "weapon_upgrades", "traps", "trap_upgrades"}
+    for i, pr in enumerate(presets):
+        where = f"presets[{i}]"
+        if not isinstance(pr, dict):
+            err(path, f"{where}: об'єкт")
+            continue
+        pid = pr.get("id")
+        where = f"presets.{pid}"
+        if not isinstance(pid, str) or not ID_RE.match(pid):
+            err(path, f"{where}: id snake_case")
+        elif pid in seen:
+            err(path, f"{where}: id повторюється")
+        seen.add(pid)
+        for key in pr:
+            if key not in allowed:
+                err(path, f"{where}: невідоме поле {key}")
+        uw = pr.get("unlock_weapon")
+        if uw not in w_ids:
+            err(path, f"{where}: unlock_weapon {uw!r} немає в weapons.json")
+        elif uw not in unlocks:
+            warns_global.append(f"{where}: жодна кімната не відкривається зброєю {uw!r}, набір не використовується")
+        wgt = pr.get("weight")
+        if not type_ok(wgt, NUM) or wgt < 0 or wgt > 100:
+            err(path, f"{where}: weight 0..100")
+        else:
+            weight_by[uw] = weight_by.get(uw, 0) + wgt
+        weap = pr.get("weapon")
+        if weap not in w_ids:
+            err(path, f"{where}: weapon {weap!r} немає в weapons.json")
+        for key, lv in (pr.get("weapon_upgrades") or {}).items():
+            mx = w_max.get((weap, key))
+            if mx is None:
+                err(path, f"{where}.weapon_upgrades: у {weap} немає прокачки {key}")
+            elif not isinstance(lv, int) or lv < 0 or lv > mx:
+                err(path, f"{where}.weapon_upgrades.{key}: рівень 0..{mx}")
+        owned = set(pr.get("traps") or [])
+        if not isinstance(pr.get("traps", []), list):
+            err(path, f"{where}.traps: масив id пасток")
+        for tid in owned:
+            t = t_by.get(tid)
+            if t is None:
+                err(path, f"{where}.traps: пастки {tid!r} немає в traps.json")
+            elif t.get("enabled") is False:
+                err(path, f"{where}.traps: пастка {tid!r} вимкнена")
+        for tid, ups in (pr.get("trap_upgrades") or {}).items():
+            t = t_by.get(tid)
+            if t is None or t.get("enabled") is False:
+                err(path, f"{where}.trap_upgrades: пастки {tid!r} немає або вимкнена")
+                continue
+            if not t.get("default_owned") and tid not in owned:
+                err(path, f"{where}.trap_upgrades.{tid}: пастки немає в traps набору (вона не default_owned)")
+            for key, lv in (ups or {}).items():
+                mx = t_max.get((tid, key))
+                if mx is None:
+                    err(path, f"{where}.trap_upgrades.{tid}: немає прокачки {key}")
+                elif not isinstance(lv, int) or lv < 0 or lv > mx:
+                    err(path, f"{where}.trap_upgrades.{tid}.{key}: рівень 0..{mx}")
+    for uw, total in weight_by.items():
+        if total <= 0:
+            err(path, f"presets для {uw}: сума ваг 0")
+
+
+warns_global = []
+
+
 def check_economy(weapons, traps, bots, room_unlocks):
     """3.1: tier/order/ціни зброї й пасток, зброя що відкриває кімнату, пул і бюджет ботів."""
     wpath, tpath = SHARED / "weapons.json", SHARED / "traps.json"
@@ -1508,6 +1593,8 @@ def main():
     room_unlocks.sort(key=lambda x: (x[0] == "template", int(re.sub(r"\D", "", x[0]) or 0)))
     check_economy(shared.get("weapons") or [], shared.get("traps") or [], shared.get("bots") or {}, room_unlocks)
     check_bot_archetypes(SHARED / "bots.json", shared.get("bots") or {}, shared.get("traps") or [])
+    check_bot_presets(SHARED / "bots.json", load_raw(SHARED / "bots.json").get("presets"), shared.get("weapons") or [], shared.get("traps") or [],
+                      shared.get("weapon_upgrades") or [], shared.get("trap_upgrades") or [], room_unlocks)
 
     check_portals(ROOT / "lobby" / "portals.json", shared.get("weapons") or [], room_unlocks)
     check_shop_soft(ROOT / "lobby" / "shop_soft.json", shared.get("weapons") or [], shared.get("traps") or [])
@@ -1543,7 +1630,7 @@ def main():
     if economy:
         print("Економіка ботів (бюджет = ціна зброї кімнати x trap_budget_mult):")
         print("\n".join(lines))
-    for w in warns:
+    for w in warns + warns_global:
         print("  УВАГА:", w)
     return 0
 
