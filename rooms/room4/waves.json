@@ -1,8 +1,8 @@
 {
   "meta": {
     "version": "BAL-0020",
-    "exported_at": "2026-11-27",
-    "note": "Room 4 ЧЕРНЕТКА: хвилі на 4 гравців з Room 3 (s1 x0.65, s2 x0.55, загін s3 = s2 Room 3 x1.25) + хвиля 6. Балансувати після блокауту й тесту BAL-0020: кількість звичайних ворогів ×0.85 (боси, бруттів, щитоносців не чіпали): прогін p4 (28.11) із вагою чернетки програно до боса, прориви хвиль 3–6 = 1001 за слабкого складу ботів. Прогін 3 (28.11): хвилі 1–5 чисті (прориви 20/70/0/50), хвиля 6 програна (прорив 860, бос 3150 дійшов з 904 HP, 6 бруттів прорвалось): брутти хвилі 6 s1/s3 4→3, щитоносці s1 6→4."
+    "exported_at": "2026-12-02",
+    "note": "Room 4 ЧЕРНЕТКА: хвилі на 4 гравців з Room 3 (s1 x0.65, s2 x0.55, загін s3 = s2 Room 3 x1.25) + хвиля 6. Балансувати після блокауту й тесту BAL-0020: кількість звичайних ворогів ×0.85 (боси, бруттів, щитоносців не чіпали): прогін p4 (28.11) із вагою чернетки програно до боса, прориви хвиль 3–6 = 1001 за слабкого складу ботів. Прогін 3 (28.11): хвилі 1–5 чисті (прориви 20/70/0/50), хвиля 6 програна (прорив 860, бос 3150 дійшов з 904 HP, 6 бруттів прорвалось): брутти хвилі 6 s1/s3 4→3, щитоносці s1 6→4. 02.12: важкі вороги хвиль 3–6 (брутти, щитоносці, воїни) поділено на базову частину і додаткову з min_players 4 (id *_x4): p4 бачить той самий склад, p1–p3 — приблизно половину важких. Причина: p2/p3 програвали хвилям 3–6 навіть при count_mult 0.3–0.5 (мінімум 1 ворог на рядок, 3 спавнери)."
   },
   "waves": [
     {
@@ -154,9 +154,19 @@
       "wave": 3,
       "spawner_id": "s1",
       "enemy_id": "warrior",
-      "count": 5,
+      "count": 3,
       "spawn_interval": 2.16,
       "wave_delay": 10
+    },
+    {
+      "id": "w3_s1_warrior_x4",
+      "wave": 3,
+      "spawner_id": "s1",
+      "enemy_id": "warrior",
+      "count": 2,
+      "spawn_interval": 2.16,
+      "wave_delay": 10,
+      "min_players": 4
     },
     {
       "id": "w3_s2_grunt",
@@ -181,18 +191,29 @@
       "wave": 3,
       "spawner_id": "s2",
       "enemy_id": "warrior",
-      "count": 4,
+      "count": 2,
       "spawn_interval": 2.34,
       "wave_delay": 10
     },
     {
-      "id": "w3_s3_brute",
+      "id": "w3_s2_warrior_x4",
+      "wave": 3,
+      "spawner_id": "s2",
+      "enemy_id": "warrior",
+      "count": 2,
+      "spawn_interval": 2.34,
+      "wave_delay": 10,
+      "min_players": 4
+    },
+    {
+      "id": "w3_s3_brute_x4",
       "wave": 3,
       "spawner_id": "s3",
       "enemy_id": "brute",
       "count": 1,
       "spawn_interval": 0.9,
-      "wave_delay": 10
+      "wave_delay": 10,
+      "min_players": 4
     },
     {
       "id": "w3_s3_grunt",
@@ -235,27 +256,48 @@
       "wave": 4,
       "spawner_id": "s1",
       "enemy_id": "shieldbearer",
-      "count": 4,
+      "count": 2,
       "spawn_interval": 3.6,
       "wave_delay": 10
+    },
+    {
+      "id": "w4_s1_shieldbearer_x4",
+      "wave": 4,
+      "spawner_id": "s1",
+      "enemy_id": "shieldbearer",
+      "count": 2,
+      "spawn_interval": 3.6,
+      "wave_delay": 10,
+      "min_players": 4
     },
     {
       "id": "w4_s1_warrior",
       "wave": 4,
       "spawner_id": "s1",
       "enemy_id": "warrior",
-      "count": 5,
+      "count": 3,
       "spawn_interval": 1.8,
       "wave_delay": 10
     },
     {
-      "id": "w4_s2_brute",
+      "id": "w4_s1_warrior_x4",
+      "wave": 4,
+      "spawner_id": "s1",
+      "enemy_id": "warrior",
+      "count": 2,
+      "spawn_interval": 1.8,
+      "wave_delay": 10,
+      "min_players": 4
+    },
+    {
+      "id": "w4_s2_brute_x4",
       "wave": 4,
       "spawner_id": "s2",
       "enemy_id": "brute",
       "count": 1,
       "spawn_interval": 7.8,
-      "wave_delay": 10
+      "wave_delay": 10,
+      "min_players": 4
     },
     {
       "id": "w4_s2_runner",
@@ -271,9 +313,19 @@
       "wave": 4,
       "spawner_id": "s2",
       "enemy_id": "warrior",
-      "count": 4,
+      "count": 2,
       "spawn_interval": 1.95,
       "wave_delay": 10
+    },
+    {
+      "id": "w4_s2_warrior_x4",
+      "wave": 4,
+      "spawner_id": "s2",
+      "enemy_id": "warrior",
+      "count": 2,
+      "spawn_interval": 1.95,
+      "wave_delay": 10,
+      "min_players": 4
     },
     {
       "id": "w4_s3_grunt",
@@ -298,9 +350,19 @@
       "wave": 5,
       "spawner_id": "s1",
       "enemy_id": "brute",
-      "count": 2,
+      "count": 1,
       "spawn_interval": 6.0,
       "wave_delay": 10
+    },
+    {
+      "id": "w5_s1_brute_x4",
+      "wave": 5,
+      "spawner_id": "s1",
+      "enemy_id": "brute",
+      "count": 1,
+      "spawn_interval": 6.0,
+      "wave_delay": 10,
+      "min_players": 4
     },
     {
       "id": "w5_s1_grunt",
@@ -334,18 +396,38 @@
       "wave": 5,
       "spawner_id": "s1",
       "enemy_id": "warrior",
-      "count": 7,
+      "count": 4,
       "spawn_interval": 1.44,
       "wave_delay": 10
+    },
+    {
+      "id": "w5_s1_warrior_x4",
+      "wave": 5,
+      "spawner_id": "s1",
+      "enemy_id": "warrior",
+      "count": 3,
+      "spawn_interval": 1.44,
+      "wave_delay": 10,
+      "min_players": 4
     },
     {
       "id": "w5_s2_brute",
       "wave": 5,
       "spawner_id": "s2",
       "enemy_id": "brute",
-      "count": 2,
+      "count": 1,
       "spawn_interval": 6.5,
       "wave_delay": 10
+    },
+    {
+      "id": "w5_s2_brute_x4",
+      "wave": 5,
+      "spawner_id": "s2",
+      "enemy_id": "brute",
+      "count": 1,
+      "spawn_interval": 6.5,
+      "wave_delay": 10,
+      "min_players": 4
     },
     {
       "id": "w5_s2_grunt",
@@ -379,36 +461,76 @@
       "wave": 5,
       "spawner_id": "s2",
       "enemy_id": "warrior",
-      "count": 7,
+      "count": 4,
       "spawn_interval": 1.56,
       "wave_delay": 10
+    },
+    {
+      "id": "w5_s2_warrior_x4",
+      "wave": 5,
+      "spawner_id": "s2",
+      "enemy_id": "warrior",
+      "count": 3,
+      "spawn_interval": 1.56,
+      "wave_delay": 10,
+      "min_players": 4
     },
     {
       "id": "w5_s3_brute",
       "wave": 5,
       "spawner_id": "s3",
       "enemy_id": "brute",
-      "count": 2,
+      "count": 1,
       "spawn_interval": 5.4,
       "wave_delay": 10
+    },
+    {
+      "id": "w5_s3_brute_x4",
+      "wave": 5,
+      "spawner_id": "s3",
+      "enemy_id": "brute",
+      "count": 1,
+      "spawn_interval": 5.4,
+      "wave_delay": 10,
+      "min_players": 4
     },
     {
       "id": "w5_s3_warrior",
       "wave": 5,
       "spawner_id": "s3",
       "enemy_id": "warrior",
-      "count": 10,
+      "count": 5,
       "spawn_interval": 1.35,
       "wave_delay": 10
+    },
+    {
+      "id": "w5_s3_warrior_x4",
+      "wave": 5,
+      "spawner_id": "s3",
+      "enemy_id": "warrior",
+      "count": 5,
+      "spawn_interval": 1.35,
+      "wave_delay": 10,
+      "min_players": 4
     },
     {
       "id": "w6_s1_brute",
       "wave": 6,
       "spawner_id": "s1",
       "enemy_id": "brute",
-      "count": 3,
+      "count": 1,
       "spawn_interval": 5.0,
       "wave_delay": 10
+    },
+    {
+      "id": "w6_s1_brute_x4",
+      "wave": 6,
+      "spawner_id": "s1",
+      "enemy_id": "brute",
+      "count": 2,
+      "spawn_interval": 5.0,
+      "wave_delay": 10,
+      "min_players": 4
     },
     {
       "id": "w6_s1_grunt",
@@ -433,9 +555,19 @@
       "wave": 6,
       "spawner_id": "s1",
       "enemy_id": "shieldbearer",
-      "count": 4,
+      "count": 2,
       "spawn_interval": 2.2,
       "wave_delay": 10
+    },
+    {
+      "id": "w6_s1_shieldbearer_x4",
+      "wave": 6,
+      "spawner_id": "s1",
+      "enemy_id": "shieldbearer",
+      "count": 2,
+      "spawn_interval": 2.2,
+      "wave_delay": 10,
+      "min_players": 4
     },
     {
       "id": "w6_s1_warlord",
@@ -451,18 +583,38 @@
       "wave": 6,
       "spawner_id": "s1",
       "enemy_id": "warrior",
-      "count": 3,
+      "count": 2,
       "spawn_interval": 1.1,
       "wave_delay": 10
+    },
+    {
+      "id": "w6_s1_warrior_x4",
+      "wave": 6,
+      "spawner_id": "s1",
+      "enemy_id": "warrior",
+      "count": 1,
+      "spawn_interval": 1.1,
+      "wave_delay": 10,
+      "min_players": 4
     },
     {
       "id": "w6_s2_brute",
       "wave": 6,
       "spawner_id": "s2",
       "enemy_id": "brute",
-      "count": 2,
+      "count": 1,
       "spawn_interval": 6.0,
       "wave_delay": 10
+    },
+    {
+      "id": "w6_s2_brute_x4",
+      "wave": 6,
+      "spawner_id": "s2",
+      "enemy_id": "brute",
+      "count": 1,
+      "spawn_interval": 6.0,
+      "wave_delay": 10,
+      "min_players": 4
     },
     {
       "id": "w6_s2_runner",
@@ -478,18 +630,38 @@
       "wave": 6,
       "spawner_id": "s2",
       "enemy_id": "warrior",
-      "count": 10,
+      "count": 5,
       "spawn_interval": 1.2,
       "wave_delay": 10
+    },
+    {
+      "id": "w6_s2_warrior_x4",
+      "wave": 6,
+      "spawner_id": "s2",
+      "enemy_id": "warrior",
+      "count": 5,
+      "spawn_interval": 1.2,
+      "wave_delay": 10,
+      "min_players": 4
     },
     {
       "id": "w6_s3_brute",
       "wave": 6,
       "spawner_id": "s3",
       "enemy_id": "brute",
-      "count": 3,
+      "count": 1,
       "spawn_interval": 5.0,
       "wave_delay": 10
+    },
+    {
+      "id": "w6_s3_brute_x4",
+      "wave": 6,
+      "spawner_id": "s3",
+      "enemy_id": "brute",
+      "count": 2,
+      "spawn_interval": 5.0,
+      "wave_delay": 10,
+      "min_players": 4
     },
     {
       "id": "w6_s3_toad",
@@ -505,9 +677,19 @@
       "wave": 6,
       "spawner_id": "s3",
       "enemy_id": "warrior",
-      "count": 10,
+      "count": 5,
       "spawn_interval": 1.2,
       "wave_delay": 10
+    },
+    {
+      "id": "w6_s3_warrior_x4",
+      "wave": 6,
+      "spawner_id": "s3",
+      "enemy_id": "warrior",
+      "count": 5,
+      "spawn_interval": 1.2,
+      "wave_delay": 10,
+      "min_players": 4
     }
   ]
 }
