@@ -2,7 +2,7 @@
   "meta": {
     "version": "BAL-0020",
     "exported_at": "2026-12-02",
-    "note": "Прокачка зброї: постійна, купується в лобі за софт (price_soft), у забігу лише діє. upgrade_types: що змінює кожна прокачка (stat = поле зброї або on_hit.<ефект>.<параметр>; op set | add | mul, типово set), назва для UI, item_id = запис kind=upgrade в items.json. weapon_upgrades: рядки рівнів, price_soft = ціна рівня в софті, value = нове значення поля на цьому рівні. Ціни 23.10.2026 поставлені попередньо (50% від старих віспових цін, до плейтестів). Арсенал 19.10.2026: рарність = скільки прокачок BAL-0020 (27.11): апгрейди револьвера під нову базу 38/0.5: шкода 41/44/47 (було 27/32/36), інтервал 0.45/0.4 (було 0.47/0.4). Томмі (01.12): шкода 11/12/13 (було 8/9/11) під нову базу 10; максимум ≈121 dps проти ≈89 у прокачаного лука. 02.12: дробовик шкода 12/13, інтервал 0.9/0.8; арбалет 100/110/120; енергогармата 9/10/11; вуду 57/64/70 (під нові бази)."
+    "note": "Прокачка зброї: постійна, купується в лобі за софт (price_soft), у забігу лише діє. upgrade_types: що змінює кожна прокачка (stat = поле зброї або on_hit.<ефект>.<параметр>; op set | add | mul, типово set), назва для UI, item_id = запис kind=upgrade в items.json. weapon_upgrades: рядки рівнів, price_soft = ціна рівня в софті, value = нове значення поля на цьому рівні. Ціни 23.10.2026 поставлені попередньо (50% від старих віспових цін, до плейтестів). Арсенал 19.10.2026: рарність = скільки прокачок BAL-0020 (27.11): апгрейди револьвера під нову базу 38/0.5: шкода 41/44/47 (було 27/32/36), інтервал 0.45/0.4 (було 0.47/0.4). Томмі (01.12): шкода 11/12/13 (було 8/9/11) під нову базу 10; максимум ≈121 dps проти ≈89 у прокачаного лука. 02.12: дробовик шкода 12/13, інтервал 0.9/0.8; арбалет 100/110/120; енергогармата 9/10/11; вуду 57/64/70 (під нові бази). 02.12 (софт-лонч, ціль ≈7 днів при ≈10 забігах/день): повна прокачка томмі 15785→6000, арбалета 50700→9000, енергогармати 74100→10000, вуду 160000→12000. Базові прокачки (шкода, темп тощо): тір 3 томмі 250/400/550, тір 4 300/450/600 — дорожчі за тір 2–3 (лук 75–175, револьвер 150–350, дробовик 190–310); спецпрокачки (запальні, мультипостріл, плазма, цілі, попіл) 1500–2000. Лук, револьвер, дробовик, рогатка, кулаки без змін."
   },
   "upgrade_types": [
     {
@@ -463,7 +463,7 @@
       "upgrade": "damage",
       "order": 150,
       "level": 1,
-      "price_soft": 470,
+      "price_soft": 250,
       "value": 11
     },
     {
@@ -472,7 +472,7 @@
       "upgrade": "damage",
       "order": 150,
       "level": 2,
-      "price_soft": 780,
+      "price_soft": 400,
       "value": 12
     },
     {
@@ -481,7 +481,7 @@
       "upgrade": "damage",
       "order": 150,
       "level": 3,
-      "price_soft": 1095,
+      "price_soft": 550,
       "value": 13
     },
     {
@@ -490,7 +490,7 @@
       "upgrade": "attack_interval",
       "order": 160,
       "level": 1,
-      "price_soft": 470,
+      "price_soft": 250,
       "value": 0.085
     },
     {
@@ -499,7 +499,7 @@
       "upgrade": "attack_interval",
       "order": 160,
       "level": 2,
-      "price_soft": 780,
+      "price_soft": 400,
       "value": 0.075
     },
     {
@@ -508,7 +508,7 @@
       "upgrade": "stability",
       "order": 170,
       "level": 1,
-      "price_soft": 470,
+      "price_soft": 250,
       "value": 4
     },
     {
@@ -517,7 +517,7 @@
       "upgrade": "stability",
       "order": 170,
       "level": 2,
-      "price_soft": 780,
+      "price_soft": 400,
       "value": 2.5
     },
     {
@@ -526,7 +526,7 @@
       "upgrade": "incendiary",
       "order": 180,
       "level": 1,
-      "price_soft": 4690,
+      "price_soft": 1500,
       "value": 4
     },
     {
@@ -535,7 +535,7 @@
       "upgrade": "incendiary",
       "order": 180,
       "level": 2,
-      "price_soft": 6250,
+      "price_soft": 2000,
       "value": 6
     },
     {
@@ -544,7 +544,7 @@
       "upgrade": "damage",
       "order": 190,
       "level": 1,
-      "price_soft": 1170,
+      "price_soft": 300,
       "value": 100
     },
     {
@@ -553,7 +553,7 @@
       "upgrade": "damage",
       "order": 190,
       "level": 2,
-      "price_soft": 1950,
+      "price_soft": 450,
       "value": 110
     },
     {
@@ -562,7 +562,7 @@
       "upgrade": "damage",
       "order": 190,
       "level": 3,
-      "price_soft": 2730,
+      "price_soft": 600,
       "value": 120
     },
     {
@@ -571,7 +571,7 @@
       "upgrade": "attack_interval",
       "order": 200,
       "level": 1,
-      "price_soft": 1170,
+      "price_soft": 300,
       "value": 1.2
     },
     {
@@ -580,7 +580,7 @@
       "upgrade": "attack_interval",
       "order": 200,
       "level": 2,
-      "price_soft": 1950,
+      "price_soft": 450,
       "value": 1.0
     },
     {
@@ -589,7 +589,7 @@
       "upgrade": "attack_interval",
       "order": 200,
       "level": 3,
-      "price_soft": 2730,
+      "price_soft": 600,
       "value": 0.85
     },
     {
@@ -598,7 +598,7 @@
       "upgrade": "multishot",
       "order": 210,
       "level": 1,
-      "price_soft": 11700,
+      "price_soft": 1600,
       "value": 2
     },
     {
@@ -607,7 +607,7 @@
       "upgrade": "multishot",
       "order": 210,
       "level": 2,
-      "price_soft": 15600,
+      "price_soft": 2000,
       "value": 3
     },
     {
@@ -616,7 +616,7 @@
       "upgrade": "crit_damage",
       "order": 220,
       "level": 1,
-      "price_soft": 1170,
+      "price_soft": 300,
       "value": 2
     },
     {
@@ -625,7 +625,7 @@
       "upgrade": "crit_damage",
       "order": 220,
       "level": 2,
-      "price_soft": 1950,
+      "price_soft": 450,
       "value": 2.5
     },
     {
@@ -634,7 +634,7 @@
       "upgrade": "crit_damage",
       "order": 220,
       "level": 3,
-      "price_soft": 2730,
+      "price_soft": 600,
       "value": 3
     },
     {
@@ -643,7 +643,7 @@
       "upgrade": "ricochet",
       "order": 230,
       "level": 1,
-      "price_soft": 1170,
+      "price_soft": 300,
       "value": 1
     },
     {
@@ -652,7 +652,7 @@
       "upgrade": "ricochet",
       "order": 230,
       "level": 2,
-      "price_soft": 1950,
+      "price_soft": 450,
       "value": 2
     },
     {
@@ -661,7 +661,7 @@
       "upgrade": "ricochet",
       "order": 230,
       "level": 3,
-      "price_soft": 2730,
+      "price_soft": 600,
       "value": 3
     },
     {
@@ -670,7 +670,7 @@
       "upgrade": "damage",
       "order": 240,
       "level": 1,
-      "price_soft": 1425,
+      "price_soft": 300,
       "value": 9
     },
     {
@@ -679,7 +679,7 @@
       "upgrade": "damage",
       "order": 240,
       "level": 2,
-      "price_soft": 2375,
+      "price_soft": 450,
       "value": 10
     },
     {
@@ -688,7 +688,7 @@
       "upgrade": "damage",
       "order": 240,
       "level": 3,
-      "price_soft": 3325,
+      "price_soft": 600,
       "value": 11
     },
     {
@@ -697,7 +697,7 @@
       "upgrade": "beam_time",
       "order": 250,
       "level": 1,
-      "price_soft": 1425,
+      "price_soft": 300,
       "value": 4
     },
     {
@@ -706,7 +706,7 @@
       "upgrade": "beam_time",
       "order": 250,
       "level": 2,
-      "price_soft": 2375,
+      "price_soft": 450,
       "value": 5
     },
     {
@@ -715,7 +715,7 @@
       "upgrade": "beam_time",
       "order": 250,
       "level": 3,
-      "price_soft": 3325,
+      "price_soft": 600,
       "value": 6
     },
     {
@@ -724,7 +724,7 @@
       "upgrade": "cooldown",
       "order": 260,
       "level": 1,
-      "price_soft": 1425,
+      "price_soft": 300,
       "value": 1.2
     },
     {
@@ -733,7 +733,7 @@
       "upgrade": "cooldown",
       "order": 260,
       "level": 2,
-      "price_soft": 2375,
+      "price_soft": 450,
       "value": 0.9
     },
     {
@@ -742,7 +742,7 @@
       "upgrade": "plasma",
       "order": 270,
       "level": 1,
-      "price_soft": 14250,
+      "price_soft": 1800,
       "value": 40
     },
     {
@@ -751,7 +751,7 @@
       "upgrade": "plasma",
       "order": 270,
       "level": 2,
-      "price_soft": 19000,
+      "price_soft": 2000,
       "value": 60
     },
     {
@@ -760,7 +760,7 @@
       "upgrade": "plasma",
       "order": 270,
       "level": 3,
-      "price_soft": 19000,
+      "price_soft": 2000,
       "value": 80
     },
     {
@@ -769,7 +769,7 @@
       "upgrade": "pierce",
       "order": 280,
       "level": 1,
-      "price_soft": 1425,
+      "price_soft": 300,
       "value": 1
     },
     {
@@ -778,7 +778,7 @@
       "upgrade": "pierce",
       "order": 280,
       "level": 2,
-      "price_soft": 2375,
+      "price_soft": 450,
       "value": 2
     },
     {
@@ -787,7 +787,7 @@
       "upgrade": "damage",
       "order": 290,
       "level": 1,
-      "price_soft": 3000,
+      "price_soft": 300,
       "value": 57
     },
     {
@@ -796,7 +796,7 @@
       "upgrade": "damage",
       "order": 290,
       "level": 2,
-      "price_soft": 5000,
+      "price_soft": 450,
       "value": 64
     },
     {
@@ -805,7 +805,7 @@
       "upgrade": "damage",
       "order": 290,
       "level": 3,
-      "price_soft": 7000,
+      "price_soft": 600,
       "value": 70
     },
     {
@@ -814,7 +814,7 @@
       "upgrade": "attack_interval",
       "order": 300,
       "level": 1,
-      "price_soft": 3000,
+      "price_soft": 300,
       "value": 0.7
     },
     {
@@ -823,7 +823,7 @@
       "upgrade": "attack_interval",
       "order": 300,
       "level": 2,
-      "price_soft": 5000,
+      "price_soft": 450,
       "value": 0.6
     },
     {
@@ -832,7 +832,7 @@
       "upgrade": "attack_interval",
       "order": 300,
       "level": 3,
-      "price_soft": 7000,
+      "price_soft": 600,
       "value": 0.5
     },
     {
@@ -841,7 +841,7 @@
       "upgrade": "burn",
       "order": 310,
       "level": 1,
-      "price_soft": 3000,
+      "price_soft": 300,
       "value": 15
     },
     {
@@ -850,7 +850,7 @@
       "upgrade": "burn",
       "order": 310,
       "level": 2,
-      "price_soft": 5000,
+      "price_soft": 450,
       "value": 20
     },
     {
@@ -859,7 +859,7 @@
       "upgrade": "burn",
       "order": 310,
       "level": 3,
-      "price_soft": 7000,
+      "price_soft": 600,
       "value": 25
     },
     {
@@ -868,7 +868,7 @@
       "upgrade": "radius",
       "order": 320,
       "level": 1,
-      "price_soft": 3000,
+      "price_soft": 300,
       "value": 5
     },
     {
@@ -877,7 +877,7 @@
       "upgrade": "radius",
       "order": 320,
       "level": 2,
-      "price_soft": 5000,
+      "price_soft": 450,
       "value": 8
     },
     {
@@ -886,7 +886,7 @@
       "upgrade": "radius",
       "order": 320,
       "level": 3,
-      "price_soft": 7000,
+      "price_soft": 600,
       "value": 12
     },
     {
@@ -895,7 +895,7 @@
       "upgrade": "targets",
       "order": 330,
       "level": 1,
-      "price_soft": 30000,
+      "price_soft": 2000,
       "value": 2
     },
     {
@@ -904,7 +904,7 @@
       "upgrade": "targets",
       "order": 330,
       "level": 2,
-      "price_soft": 40000,
+      "price_soft": 2500,
       "value": 3
     },
     {
@@ -913,7 +913,7 @@
       "upgrade": "ash",
       "order": 340,
       "level": 1,
-      "price_soft": 30000,
+      "price_soft": 2100,
       "value": 100
     }
   ]
