@@ -1,0 +1,61 @@
+name: Баг (QA)
+description: Багрепорт для агентів J / B / V. Правила — docs/qa-bugs.md. Експлойти сюди НЕ писати (репо публічне).
+title: "[R?] коротко: що саме зламано"
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Мітки ставить Q: `owner:J|B|V`, `S1–S4`, `type:*`. Репозиторій публічний — без токенів, user_id, експлойтів.
+  - type: textarea
+    id: env
+    attributes:
+      label: Середовище
+      description: Place, Studio/Team Test/live, команда (люди+боти, пресет), версії пекеджів, коміт конфігів і гілка, пристрій/ввід, мова, debug
+      value: |
+        - Place:
+        - Де:
+        - Команда / пресет / TeamSizeOverride:
+        - Пекеджі (TowerDefense / TowerDefenseServer / Core):
+        - Конфіги (коміт, main/release):
+        - Пристрій / ввід / мова / debug:
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Кроки відтворення
+      value: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Очікувано
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Фактично
+    validations:
+      required: true
+  - type: dropdown
+    id: freq
+    attributes:
+      label: Імовірність
+      options: [завжди, часто, рідко, один раз]
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Докази
+      description: Output/лог, телеметрія, хвиля і час, скрін/відео. Для балансу — таблиця прогонів (кімната, команда, пресет, N, % перемог, ціль).
+  - type: textarea
+    id: hypothesis
+    attributes:
+      label: Гіпотеза (не факт)
