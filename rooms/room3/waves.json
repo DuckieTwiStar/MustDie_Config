@@ -2,7 +2,7 @@
   "meta": {
     "version": "BAL-0020",
     "exported_at": "2026-12-08",
-    "note": "Хвилі Room 3 під 4 гравців, жорсткіші за Room 2 (≈2–3× ворогів, швидкі зомбі runner). s2 = загін: вороги чекають за дверима, поки їх не виламають 04.12: версію піднято до BAL-0020 без зміни хвиль (зміст з 09.11; баланс BAL-0020 для R3 — у players.json і run_rewards.json), щоб телеметрія не змішувала версії (Issue #4). 08.12: 5→6 хвиль (ціль ≈8 хв). Сумарне HP ≈+3%; ескорт боса 11.2→7.1 тис. HP, частина важких перенесена в хв.5; загін s2 як був."
+    "note": "Хвилі Room 3 під 4 гравців, жорсткіші за Room 2 (≈2–3× ворогів, швидкі зомбі runner). s2 = загін: вороги чекають за дверима, поки їх не виламають 04.12: версію піднято до BAL-0020 без зміни хвиль (зміст з 09.11; баланс BAL-0020 для R3 — у players.json і run_rewards.json), щоб телеметрія не змішувала версії (Issue #4). 08.12: 5→6 хвиль (ціль ≈8 хв). Сумарне HP ≈+3%; ескорт боса 11.2→7.1 тис. HP, частина важких перенесена в хв.5; загін s2 як був. 08.12 (2): прогін p4 10.0 хв і 75% бази (ціль ≈8 хв, 45–60%): грунти й бігуни ×0.75 (той самий час спавну), 40% знятого HP → воїни; door_timer 35→25."
   },
   "waves": [
     {
@@ -10,8 +10,8 @@
       "wave": 1,
       "spawner_id": "s1",
       "enemy_id": "grunt",
-      "count": 16,
-      "spawn_interval": 0.8,
+      "count": 12,
+      "spawn_interval": 1.07,
       "wave_delay": 0
     },
     {
@@ -19,8 +19,8 @@
       "wave": 1,
       "spawner_id": "s1",
       "enemy_id": "runner",
-      "count": 12,
-      "spawn_interval": 1.2,
+      "count": 9,
+      "spawn_interval": 1.6,
       "wave_delay": 0
     },
     {
@@ -28,8 +28,8 @@
       "wave": 1,
       "spawner_id": "s2",
       "enemy_id": "grunt",
-      "count": 8,
-      "spawn_interval": 1.5,
+      "count": 6,
+      "spawn_interval": 2.0,
       "wave_delay": 0
     },
     {
@@ -37,8 +37,8 @@
       "wave": 2,
       "spawner_id": "s1",
       "enemy_id": "grunt",
-      "count": 20,
-      "spawn_interval": 0.7,
+      "count": 15,
+      "spawn_interval": 0.93,
       "wave_delay": 10
     },
     {
@@ -46,8 +46,8 @@
       "wave": 2,
       "spawner_id": "s1",
       "enemy_id": "runner",
-      "count": 14,
-      "spawn_interval": 1.0,
+      "count": 10,
+      "spawn_interval": 1.4,
       "wave_delay": 10
     },
     {
@@ -64,7 +64,7 @@
       "wave": 2,
       "spawner_id": "s1",
       "enemy_id": "warrior",
-      "count": 3,
+      "count": 4,
       "spawn_interval": 2.5,
       "wave_delay": 10
     },
@@ -73,8 +73,8 @@
       "wave": 2,
       "spawner_id": "s2",
       "enemy_id": "runner",
-      "count": 6,
-      "spawn_interval": 1.5,
+      "count": 4,
+      "spawn_interval": 2.25,
       "wave_delay": 10
     },
     {
@@ -91,8 +91,8 @@
       "wave": 3,
       "spawner_id": "s1",
       "enemy_id": "grunt",
-      "count": 12,
-      "spawn_interval": 0.6,
+      "count": 9,
+      "spawn_interval": 0.8,
       "wave_delay": 10
     },
     {
@@ -100,8 +100,8 @@
       "wave": 3,
       "spawner_id": "s1",
       "enemy_id": "runner",
-      "count": 20,
-      "spawn_interval": 0.8,
+      "count": 15,
+      "spawn_interval": 1.07,
       "wave_delay": 10
     },
     {
@@ -118,7 +118,7 @@
       "wave": 3,
       "spawner_id": "s1",
       "enemy_id": "warrior",
-      "count": 10,
+      "count": 11,
       "spawn_interval": 1.8,
       "wave_delay": 10
     },
@@ -137,8 +137,8 @@
       "wave": 3,
       "spawner_id": "s2",
       "enemy_id": "grunt",
-      "count": 10,
-      "spawn_interval": 1.0,
+      "count": 8,
+      "spawn_interval": 1.25,
       "wave_delay": 10
     },
     {
@@ -155,8 +155,8 @@
       "wave": 4,
       "spawner_id": "s1",
       "enemy_id": "runner",
-      "count": 16,
-      "spawn_interval": 0.6,
+      "count": 12,
+      "spawn_interval": 0.8,
       "wave_delay": 10
     },
     {
@@ -164,7 +164,7 @@
       "wave": 4,
       "spawner_id": "s1",
       "enemy_id": "warrior",
-      "count": 12,
+      "count": 13,
       "spawn_interval": 1.5,
       "wave_delay": 10
     },
@@ -173,8 +173,8 @@
       "wave": 4,
       "spawner_id": "s2",
       "enemy_id": "grunt",
-      "count": 20,
-      "spawn_interval": 0.8,
+      "count": 15,
+      "spawn_interval": 1.07,
       "wave_delay": 10
     },
     {
@@ -182,8 +182,8 @@
       "wave": 4,
       "spawner_id": "s2",
       "enemy_id": "runner",
-      "count": 8,
-      "spawn_interval": 1.0,
+      "count": 6,
+      "spawn_interval": 1.33,
       "wave_delay": 10
     },
     {
@@ -209,8 +209,8 @@
       "wave": 5,
       "spawner_id": "s1",
       "enemy_id": "grunt",
-      "count": 18,
-      "spawn_interval": 0.5,
+      "count": 14,
+      "spawn_interval": 0.64,
       "wave_delay": 10
     },
     {
@@ -218,8 +218,8 @@
       "wave": 5,
       "spawner_id": "s1",
       "enemy_id": "runner",
-      "count": 24,
-      "spawn_interval": 0.5,
+      "count": 18,
+      "spawn_interval": 0.67,
       "wave_delay": 10
     },
     {
@@ -245,7 +245,7 @@
       "wave": 5,
       "spawner_id": "s1",
       "enemy_id": "warrior",
-      "count": 6,
+      "count": 7,
       "spawn_interval": 1.3,
       "wave_delay": 10
     },
@@ -281,8 +281,8 @@
       "wave": 6,
       "spawner_id": "s1",
       "enemy_id": "grunt",
-      "count": 14,
-      "spawn_interval": 0.5,
+      "count": 10,
+      "spawn_interval": 0.7,
       "wave_delay": 10
     },
     {
@@ -290,8 +290,8 @@
       "wave": 6,
       "spawner_id": "s1",
       "enemy_id": "runner",
-      "count": 18,
-      "spawn_interval": 0.5,
+      "count": 14,
+      "spawn_interval": 0.64,
       "wave_delay": 10
     },
     {
@@ -326,7 +326,7 @@
       "wave": 6,
       "spawner_id": "s1",
       "enemy_id": "warrior",
-      "count": 5,
+      "count": 6,
       "spawn_interval": 1.2,
       "wave_delay": 10
     },

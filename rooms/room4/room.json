@@ -1,8 +1,8 @@
 {
   "meta": {
-    "version": "BAL-0006",
-    "exported_at": "2026-11-01",
-    "note": "Room 4: висока «школа/Hard Climb», два головні спавнери s1/s2 + загін s3 біля перехрестя. Геометрія в Place"
+    "version": "BAL-0020",
+    "exported_at": "2026-12-08",
+    "note": "Room 4: висока «школа/Hard Climb», два головні спавнери s1/s2 + загін s3 біля перехрестя. Геометрія в Place 08.12: door_timer 35→25 (тривалість забігу; R3/R4 25 = інтро ≈17 с + розстановка)."
   },
   "room": {
     "id": "room4",
@@ -10,7 +10,7 @@
     "name_uk": "Кімната 4",
     "unlock_weapon": "tommy",
     "base_hp": 1000,
-    "door_timer": 35,
+    "door_timer": 25,
     "spawners": [
       {
         "id": "s1",

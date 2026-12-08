@@ -1,8 +1,8 @@
 {
   "meta": {
-    "version": "BAL-0006",
-    "exported_at": "2026-11-01",
-    "note": "Room 2: два спавнери, гілки сходяться у вузлі. Геометрія в Place"
+    "version": "BAL-0020",
+    "exported_at": "2026-12-08",
+    "note": "Room 2: два спавнери, гілки сходяться у вузлі. Геометрія в Place 08.12: door_timer 35→20 (тривалість забігу; R3/R4 25 = інтро ≈17 с + розстановка)."
   },
   "room": {
     "id": "room2",
@@ -10,7 +10,7 @@
     "name_uk": "Кімната 2",
     "unlock_weapon": "bow",
     "base_hp": 900,
-    "door_timer": 35,
+    "door_timer": 20,
     "spawners": [
       {
         "id": "s1",
