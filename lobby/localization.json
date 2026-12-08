@@ -440,6 +440,26 @@
    "pt-br": "[X] Destruir  (+{amount})",
    "uk": "[X] Знищити  (+{amount})"
   },
+  "room.trap.ask_remove": {
+   "en": "[X] Ask to remove",
+   "de": "[X] Entfernen erbitten",
+   "fr": "[X] Demander le retrait",
+   "it": "[X] Chiedi di rimuovere",
+   "es": "[X] Pedir que la quite",
+   "pt-pt": "[X] Pedir para retirar",
+   "pt-br": "[X] Pedir para remover",
+   "uk": "[X] Попросити прибрати"
+  },
+  "room.trap.ask_cancel": {
+   "en": "[X] Cancel request",
+   "de": "[X] Bitte zurückziehen",
+   "fr": "[X] Annuler la demande",
+   "it": "[X] Annulla richiesta",
+   "es": "[X] Cancelar petición",
+   "pt-pt": "[X] Cancelar pedido",
+   "pt-br": "[X] Cancelar pedido",
+   "uk": "[X] Скасувати запит"
+  },
   "msg.trap.not_unlocked": {
    "en": "This trap is not unlocked",
    "de": "Diese Falle ist nicht freigeschaltet",
@@ -539,6 +559,86 @@
    "pt-pt": "As melhorias de armadilhas compram-se no lobby",
    "pt-br": "As melhorias de armadilhas são compradas no lobby",
    "uk": "Покращення пасток купують у лобі"
+  },
+  "msg.trap.mark_sent": {
+   "en": "Request sent to the trap owner",
+   "de": "Bitte an den Besitzer der Falle gesendet",
+   "fr": "Demande envoyée au propriétaire du piège",
+   "it": "Richiesta inviata al proprietario della trappola",
+   "es": "Petición enviada al dueño de la trampa",
+   "pt-pt": "Pedido enviado ao dono da armadilha",
+   "pt-br": "Pedido enviado ao dono da armadilha",
+   "uk": "Запит надіслано власнику пастки"
+  },
+  "msg.trap.mark_withdrawn": {
+   "en": "Request cancelled",
+   "de": "Bitte zurückgezogen",
+   "fr": "Demande annulée",
+   "it": "Richiesta annullata",
+   "es": "Petición cancelada",
+   "pt-pt": "Pedido cancelado",
+   "pt-br": "Pedido cancelado",
+   "uk": "Запит скасовано"
+  },
+  "msg.trap.mark_kept": {
+   "en": "The owner kept the trap",
+   "de": "Der Besitzer behält die Falle",
+   "fr": "Le propriétaire garde le piège",
+   "it": "Il proprietario tiene la trappola",
+   "es": "El dueño mantiene la trampa",
+   "pt-pt": "O dono manteve a armadilha",
+   "pt-br": "O dono manteve a armadilha",
+   "uk": "Власник залишив пастку"
+  },
+  "msg.trap.mark_blocked": {
+   "en": "The owner already chose to keep this trap",
+   "de": "Der Besitzer hat schon entschieden, diese Falle zu behalten",
+   "fr": "Le propriétaire a déjà choisi de garder ce piège",
+   "it": "Il proprietario ha già deciso di tenere questa trappola",
+   "es": "El dueño ya decidió mantener esta trampa",
+   "pt-pt": "O dono já decidiu manter esta armadilha",
+   "pt-br": "O dono já decidiu manter esta armadilha",
+   "uk": "Власник уже вирішив залишити цю пастку"
+  },
+  "msg.trap.mark_done": {
+   "en": "The trap was removed at your request",
+   "de": "Die Falle wurde auf deine Bitte entfernt",
+   "fr": "Le piège a été retiré à ta demande",
+   "it": "La trappola è stata rimossa su tua richiesta",
+   "es": "La trampa se quitó a petición tuya",
+   "pt-pt": "A armadilha foi retirada a teu pedido",
+   "pt-br": "A armadilha foi removida a seu pedido",
+   "uk": "Пастку прибрано на твій запит"
+  },
+  "ui.trapmark.ask": {
+   "en": "{name} asks you to remove your trap: {trap}",
+   "de": "{name} bittet dich, deine Falle zu entfernen: {trap}",
+   "fr": "{name} te demande de retirer ton piège : {trap}",
+   "it": "{name} ti chiede di rimuovere la tua trappola: {trap}",
+   "es": "{name} te pide que quites tu trampa: {trap}",
+   "pt-pt": "{name} pede-te para retirares a tua armadilha: {trap}",
+   "pt-br": "{name} pediu para você remover sua armadilha: {trap}",
+   "uk": "{name} просить прибрати твою пастку: {trap}"
+  },
+  "ui.trapmark.remove": {
+   "en": "Remove",
+   "de": "Entfernen",
+   "fr": "Retirer",
+   "it": "Rimuovi",
+   "es": "Quitar",
+   "pt-pt": "Retirar",
+   "pt-br": "Remover",
+   "uk": "Прибрати"
+  },
+  "ui.trapmark.keep": {
+   "en": "Keep",
+   "de": "Behalten",
+   "fr": "Garder",
+   "it": "Tieni",
+   "es": "Mantener",
+   "pt-pt": "Manter",
+   "pt-br": "Manter",
+   "uk": "Залишити"
   },
   "msg.weapon.not_owned": {
    "en": "Weapon not owned",
