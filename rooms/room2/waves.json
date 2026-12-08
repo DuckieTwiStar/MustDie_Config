@@ -2,7 +2,7 @@
   "meta": {
     "version": "BAL-0020",
     "exported_at": "2026-12-08",
-    "note": "Хвилі Room 2, розраховані на 4 гравців; для меншої команди players.json зменшує кількість. min_players: рядок лише для команди від N гравців BAL-0020 (26.11): хвиля 8, ескорт боса зменшено до ≈45% оригіналу (warlord лишається змістом хвилі). 03.12: згладжено пік хв.7 (ефективне HP на p4 20.3 тис. проти 11.7 у хв.6 і 11.9 у фіналі; у всіх поразках R2 прорив воїнів саме тут): воїни хв.7 12+12→8+8, частина в хв.6 (3→5) і ескорт боса хв.8 (2→3, 4→5). 08.12: 8→6 хвиль (R2 8.2 хв була довша за R3/R4 і найслабша зброя; ціль ≈6.5–7 хв). Сумарне HP ≈+1%, наростання рівне: жаба з хв.2, брут з хв.3 (лише від 3 гравців), щитоносець з хв.4, хв.6 = warlord + ескорт. 08.12 (2): прогін p4 — поразка у хв.4 (злиті хвилі дали тиск раніше, ніж команда встигла добудуватись): хв.1 36→24 грунти, +12 грунтів у хв.5. 08.12 (3): після хв.1 24 і p4 count 1.75 — знову поразка у хв.5 (прориви 105/210/450): тривалість 8→6.5 хв при тій самій шкоді команди потребує ≈−20% HP → звичайні вороги хв.2–6 ×0.8."
+    "note": "Хвилі Room 2, розраховані на 4 гравців; для меншої команди players.json зменшує кількість. min_players: рядок лише для команди від N гравців BAL-0020 (26.11): хвиля 8, ескорт боса зменшено до ≈45% оригіналу (warlord лишається змістом хвилі). 03.12: згладжено пік хв.7 (ефективне HP на p4 20.3 тис. проти 11.7 у хв.6 і 11.9 у фіналі; у всіх поразках R2 прорив воїнів саме тут): воїни хв.7 12+12→8+8, частина в хв.6 (3→5) і ескорт боса хв.8 (2→3, 4→5). 08.12: 8→6 хвиль (R2 8.2 хв була довша за R3/R4 і найслабша зброя; ціль ≈6.5–7 хв). Сумарне HP ≈+1%, наростання рівне: жаба з хв.2, брут з хв.3 (лише від 3 гравців), щитоносець з хв.4, хв.6 = warlord + ескорт. 08.12 (2): прогін p4 — поразка у хв.4 (злиті хвилі дали тиск раніше, ніж команда встигла добудуватись): хв.1 36→24 грунти, +12 грунтів у хв.5. 08.12 (3): після хв.1 24 і p4 count 1.75 — знову поразка у хв.5 (прориви 105/210/450): тривалість 8→6.5 хв при тій самій шкоді команди потребує ≈−20% HP → звичайні вороги хв.2–6 ×0.8. 08.12 (4): ×0.8 у хв.2–6 — знову поразка у хв.5 (прориви 290/375/240): ефективне HP хв.3–5 на p4 відповідало старим хв.4/6/7 при економіці хв.3–5 → звичайні вороги хв.3–5 ще ×0.8; p4 hp_mult 1.3→1.2."
   },
   "waves": [
     {
@@ -73,8 +73,8 @@
       "wave": 3,
       "spawner_id": "s1",
       "enemy_id": "grunt",
-      "count": 14,
-      "spawn_interval": 0.9,
+      "count": 11,
+      "spawn_interval": 1.15,
       "wave_delay": 10
     },
     {
@@ -82,8 +82,8 @@
       "wave": 3,
       "spawner_id": "s1",
       "enemy_id": "warrior",
-      "count": 3,
-      "spawn_interval": 2.67,
+      "count": 2,
+      "spawn_interval": 4.0,
       "wave_delay": 10
     },
     {
@@ -91,8 +91,8 @@
       "wave": 3,
       "spawner_id": "s1",
       "enemy_id": "toad",
-      "count": 4,
-      "spawn_interval": 2.0,
+      "count": 3,
+      "spawn_interval": 2.67,
       "wave_delay": 10
     },
     {
@@ -110,8 +110,8 @@
       "wave": 3,
       "spawner_id": "s2",
       "enemy_id": "grunt",
-      "count": 10,
-      "spawn_interval": 0.96,
+      "count": 8,
+      "spawn_interval": 1.2,
       "wave_delay": 10
     },
     {
@@ -119,8 +119,8 @@
       "wave": 3,
       "spawner_id": "s2",
       "enemy_id": "warrior",
-      "count": 5,
-      "spawn_interval": 2.16,
+      "count": 4,
+      "spawn_interval": 2.7,
       "wave_delay": 10
     },
     {
@@ -128,8 +128,8 @@
       "wave": 3,
       "spawner_id": "s2",
       "enemy_id": "toad",
-      "count": 4,
-      "spawn_interval": 2.0,
+      "count": 3,
+      "spawn_interval": 2.67,
       "wave_delay": 10
     },
     {
@@ -147,8 +147,8 @@
       "wave": 4,
       "spawner_id": "s1",
       "enemy_id": "grunt",
-      "count": 14,
-      "spawn_interval": 0.77,
+      "count": 11,
+      "spawn_interval": 0.98,
       "wave_delay": 10
     },
     {
@@ -165,8 +165,8 @@
       "wave": 4,
       "spawner_id": "s1",
       "enemy_id": "warrior",
-      "count": 4,
-      "spawn_interval": 2.0,
+      "count": 3,
+      "spawn_interval": 2.67,
       "wave_delay": 10
     },
     {
@@ -183,8 +183,8 @@
       "wave": 4,
       "spawner_id": "s2",
       "enemy_id": "grunt",
-      "count": 13,
-      "spawn_interval": 0.74,
+      "count": 10,
+      "spawn_interval": 0.96,
       "wave_delay": 10
     },
     {
@@ -192,8 +192,8 @@
       "wave": 4,
       "spawner_id": "s2",
       "enemy_id": "warrior",
-      "count": 6,
-      "spawn_interval": 1.87,
+      "count": 5,
+      "spawn_interval": 2.24,
       "wave_delay": 10
     },
     {
@@ -210,8 +210,8 @@
       "wave": 5,
       "spawner_id": "s1",
       "enemy_id": "grunt",
-      "count": 14,
-      "spawn_interval": 0.64,
+      "count": 11,
+      "spawn_interval": 0.81,
       "wave_delay": 10
     },
     {
@@ -228,8 +228,8 @@
       "wave": 5,
       "spawner_id": "s1",
       "enemy_id": "toad",
-      "count": 5,
-      "spawn_interval": 1.8,
+      "count": 4,
+      "spawn_interval": 2.25,
       "wave_delay": 10
     },
     {
@@ -237,8 +237,8 @@
       "wave": 5,
       "spawner_id": "s1",
       "enemy_id": "warrior",
-      "count": 6,
-      "spawn_interval": 1.6,
+      "count": 5,
+      "spawn_interval": 1.92,
       "wave_delay": 10
     },
     {
@@ -265,8 +265,8 @@
       "wave": 5,
       "spawner_id": "s2",
       "enemy_id": "grunt",
-      "count": 22,
-      "spawn_interval": 0.57,
+      "count": 18,
+      "spawn_interval": 0.7,
       "wave_delay": 10
     },
     {
@@ -274,8 +274,8 @@
       "wave": 5,
       "spawner_id": "s2",
       "enemy_id": "toad",
-      "count": 5,
-      "spawn_interval": 1.8,
+      "count": 4,
+      "spawn_interval": 2.25,
       "wave_delay": 10
     },
     {
@@ -283,8 +283,8 @@
       "wave": 5,
       "spawner_id": "s2",
       "enemy_id": "warrior",
-      "count": 6,
-      "spawn_interval": 1.6,
+      "count": 5,
+      "spawn_interval": 1.92,
       "wave_delay": 10
     },
     {
