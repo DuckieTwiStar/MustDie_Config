@@ -1020,6 +1020,66 @@
    "pt-br": "Ficar e jogar",
    "uk": "Залишитись і грати"
   },
+  "room.results.booster_econ": {
+   "en": "Coin booster",
+   "de": "Münz-Booster",
+   "fr": "Boost de pièces",
+   "it": "Booster monete",
+   "es": "Potenciador de monedas",
+   "pt-pt": "Potenciador de moedas",
+   "pt-br": "Booster de moedas",
+   "uk": "Бустер монет"
+  },
+  "room.results.booster_econ_hint": {
+   "en": "×{n} coins",
+   "de": "×{n} Münzen",
+   "fr": "×{n} pièces",
+   "it": "×{n} monete",
+   "es": "×{n} monedas",
+   "pt-pt": "×{n} moedas",
+   "pt-br": "×{n} moedas",
+   "uk": "×{n} монет"
+  },
+  "room.results.vip": {
+   "en": "VIP bonus",
+   "de": "VIP-Bonus",
+   "fr": "Bonus VIP",
+   "it": "Bonus VIP",
+   "es": "Bonus VIP",
+   "pt-pt": "Bónus VIP",
+   "pt-br": "Bônus VIP",
+   "uk": "Бонус VIP"
+  },
+  "room.results.vip_hint": {
+   "en": "+{n}% coins",
+   "de": "+{n} % Münzen",
+   "fr": "+{n} % de pièces",
+   "it": "+{n}% monete",
+   "es": "+{n} % de monedas",
+   "pt-pt": "+{n}% de moedas",
+   "pt-br": "+{n}% de moedas",
+   "uk": "+{n}% монет"
+  },
+  "room.results.vip_would": {
+   "en": "With VIP",
+   "de": "Mit VIP",
+   "fr": "Avec VIP",
+   "it": "Con VIP",
+   "es": "Con VIP",
+   "pt-pt": "Com VIP",
+   "pt-br": "Com VIP",
+   "uk": "З VIP"
+  },
+  "room.results.vip_would_hint": {
+   "en": "you'd get +{n}% coins",
+   "de": "du bekämst +{n} % Münzen",
+   "fr": "tu aurais +{n} % de pièces",
+   "it": "avresti +{n}% monete",
+   "es": "tendrías +{n} % de monedas",
+   "pt-pt": "terias +{n}% de moedas",
+   "pt-br": "você teria +{n}% de moedas",
+   "uk": "було б +{n}% монет"
+  },
   "sys.kick.load_failed": {
    "en": "Couldn't load your data. Please try joining again.",
    "de": "Deine Daten konnten nicht geladen werden. Bitte versuche es erneut.",
