@@ -75,13 +75,29 @@ NEW["MD_Icon_Soft_XL"] = (
     + sparkle(96, 120, 30) + sparkle(420, 100, 34) + sparkle(452, 260, 22))
 
 # ---------- набори й VIP ----------
-NEW["MD_Icon_Offer_Starter"] = (
-    f'<rect x="96" y="226" width="320" height="226" rx="24" {S("#3fc6c0")}/>'
-    f'<rect x="76" y="170" width="360" height="80" rx="20" {S("#62e0d6")}/>'
-    f'<rect x="226" y="170" width="60" height="282" fill="{PURPLE}" stroke="{OL}" stroke-width="12" stroke-linejoin="round"/>'
-    f'<path d="M256 170 C204 80 124 104 150 152 C168 184 256 170 256 170 C256 170 344 184 362 152 C388 104 308 80 256 170 Z" {S(PURPLE)}/>'
-    + hl("M122 262 V420", 9)
-    + coin(372, 392, 56) + sparkle(404, 96, 40, YELLOW) + sparkle(108, 110, 26))
+# Рюкзак новачка: з нього визирає вміст набору (софт, бустери, ефект). Не подарунок: подарунок читається як «безкоштовно».
+def _starter():
+    BAG, BAG_D, FLAP = "#e8823a", "#c4622a", "#f2a052"
+    return (
+        # що визирає зверху: банка віспів, ріг, монети, райдужна зірка
+        f'<g transform="translate(178 112) scale(0.34) translate(-256 -256)">{JAR}</g>'
+        f'<g transform="translate(330 120) scale(0.36) rotate(-20 256 256) translate(-256 -256)">{HORN}</g>'
+        + coin(250, 150, 44) + coin(300, 176, 36)
+        + sparkle(406, 92, 40, YELLOW)
+        # лямки ззаду
+        + f'<path d="M150 210 Q110 300 132 400" fill="none" stroke="{OL}" stroke-width="34" stroke-linecap="round"/>'
+        f'<path d="M150 210 Q110 300 132 400" fill="none" stroke="{BAG_D}" stroke-width="18" stroke-linecap="round"/>'
+        # корпус
+        f'<path d="M112 200 Q112 170 150 170 H362 Q400 170 400 200 V430 Q400 462 368 462 H144 Q112 462 112 430 Z" {S(BAG)}/>'
+        # клапан
+        f'<path d="M112 200 Q112 166 150 166 H362 Q400 166 400 200 V262 Q256 300 112 262 Z" {S(FLAP)}/>'
+        f'<rect x="236" y="256" width="40" height="52" rx="8" {S(GOLD, 10)}/>'
+        # передня кишеня з райдужною нашивкою
+        f'<rect x="166" y="330" width="180" height="104" rx="22" {S(BAG_D)}/>'
+        f'<path d="M210 392 A46 46 0 0 1 302 392" fill="none" stroke="#ff5a5a" stroke-width="10" stroke-linecap="round"/>'
+        f'<path d="M222 392 A34 34 0 0 1 290 392" fill="none" stroke="#ffd23f" stroke-width="10" stroke-linecap="round"/>'
+        f'<path d="M234 392 A22 22 0 0 1 278 392" fill="none" stroke="#4aa3ff" stroke-width="10" stroke-linecap="round"/>'
+        + hl("M138 296 V420", 9))
 
 NEW["MD_Icon_Offer_Explorer"] = (
     f'<g transform="rotate(-10 256 330)"><path d="M70 270 L442 270 L442 440 L70 440 Z" {S("#f1e2b8")}/>'
@@ -143,6 +159,8 @@ def buddy(cx, color):
     return (f'<path d="M{cx-52} 470 Q{cx-52} 392 {cx} 392 Q{cx+52} 392 {cx+52} 470 Z" {S(color, 12)}/>'
             f'<circle cx="{cx}" cy="356" r="40" {S(color, 12)}/>')
 NEW["MD_Icon_Booster_Team"] = HORN + buddy(150, GREEN) + buddy(256, BLUE) + buddy(362, ORANGE)
+
+NEW["MD_Icon_Offer_Starter"] = _starter()
 
 def mini(body, tx, ty, sc):
     return f'<g transform="translate({tx} {ty}) scale({sc}) translate(-256 -256)">{body}</g>'
