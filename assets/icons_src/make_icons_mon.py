@@ -125,14 +125,20 @@ JAR = (
     + hl("M128 300 V400", 10) + hl("M300 140 L326 150", 7))
 NEW["MD_Icon_Booster_Wisps"] = JAR + sparkle(424, 120, 30, "#e4ccff")
 
+HORN_PATH = "M74 262 Q120 120 386 60 L420 252 Q240 196 98 286 Q70 290 74 262 Z"
 HORN = (
-    f'<path d="M80 236 Q120 120 270 120 L360 70 Q400 60 406 100 L420 230 Q424 270 384 262 L300 246 Q200 236 150 300 Q120 330 96 300 Q72 270 80 236 Z" {S("#f1e6c8")}/>'
-    f'<path d="M226 126 Q240 190 232 246 M300 116 Q312 180 304 248" stroke="{OL}" stroke-width="30" fill="none"/>'
-    f'<path d="M226 126 Q240 190 232 246 M300 116 Q312 180 304 248" stroke="{GOLD}" stroke-width="16" fill="none"/>'
-    f'<ellipse cx="412" cy="164" rx="30" ry="98" transform="rotate(-8 412 164)" {S(LEATHER, 12)}/>'
-    f'<path d="M454 100 Q480 164 458 230 M484 80 Q514 164 488 250" fill="none" stroke="{OL}" stroke-width="22" stroke-linecap="round"/>'
-    f'<path d="M454 100 Q480 164 458 230 M484 80 Q514 164 488 250" fill="none" stroke="{YELLOW}" stroke-width="10" stroke-linecap="round"/>'
-    + hl("M120 220 Q150 170 210 150", 9))
+    f'<defs><clipPath id="hornclip"><path d="{HORN_PATH}"/></clipPath></defs>'
+    f'<path d="{HORN_PATH}" {S("#f1e6c8")}/>'
+    f'<g clip-path="url(#hornclip)"><path d="M70 300 Q200 180 420 220 L420 300 Z" fill="#d8c79c"/>'
+    f'<path d="M196 60 L236 300 M296 40 L330 300" stroke="{OL}" stroke-width="40"/>'
+    f'<path d="M196 60 L236 300 M296 40 L330 300" stroke="{GOLD}" stroke-width="24"/></g>'
+    f'<path d="{HORN_PATH}" fill="none" stroke="{OL}" stroke-width="14" stroke-linejoin="round"/>'
+    f'<ellipse cx="402" cy="156" rx="40" ry="104" transform="rotate(-10 402 156)" {S(GOLD, 14)}/>'
+    f'<ellipse cx="404" cy="156" rx="24" ry="80" transform="rotate(-10 404 156)" fill="#3a2414"/>'
+    f'<path d="M58 250 L96 236 L110 278 L72 292 Z" {S(GOLD, 12)}/>'
+    f'<path d="M462 92 Q488 156 466 220 M492 70 Q522 156 496 242" fill="none" stroke="{OL}" stroke-width="22" stroke-linecap="round"/>'
+    f'<path d="M462 92 Q488 156 466 220 M492 70 Q522 156 496 242" fill="none" stroke="{YELLOW}" stroke-width="10" stroke-linecap="round"/>'
+    + hl("M120 232 Q170 150 270 110", 9))
 def buddy(cx, color):
     return (f'<path d="M{cx-52} 470 Q{cx-52} 392 {cx} 392 Q{cx+52} 392 {cx+52} 470 Z" {S(color, 12)}/>'
             f'<circle cx="{cx}" cy="356" r="40" {S(color, 12)}/>')
@@ -184,9 +190,10 @@ def recolor(body, pairs):
     return body
 _tommy = base.ICONS["MD_Icon_Weapon_Tommy"]
 NEW["MD_Icon_Skin_TommyExplorer"] = (
-    recolor(_tommy, [(STEEL, BRASS), (STEEL_D, OLIVE), (BROWN, LEATHER), (WOOD, KHAKI)])
+    recolor(_tommy, [(STEEL, GOLD), (STEEL_D, GOLD_D), (BROWN, "#9a3f22"), (WOOD, "#c8552e")])
     + f'<circle cx="112" cy="404" r="46" {S(KHAKI, 12)}/><circle cx="112" cy="404" r="30" fill="#f1e2b8" stroke="{OL}" stroke-width="6"/>'
-    + f'<path d="M112 378 L122 404 L112 430 L102 404 Z" fill="{RED}" stroke="{OL}" stroke-width="5" stroke-linejoin="round"/>')
+    + f'<path d="M112 378 L122 404 L112 430 L102 404 Z" fill="{RED}" stroke="{OL}" stroke-width="5" stroke-linejoin="round"/>'
+    + sparkle(400, 120, 34, GOLD_L) + sparkle(436, 360, 24) + sparkle(250, 150, 18, GOLD_L))
 
 # ---------- вписати в коло обрізання ----------
 FIT = {"MD_Icon_Booster_Team": 0.84, "MD_Icon_Soft_M": 0.94, "MD_Icon_Soft_XL": 0.9, "MD_Icon_Pass_VIP": 0.9,
