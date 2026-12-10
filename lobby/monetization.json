@@ -1,0 +1,660 @@
+{
+  "meta": {
+    "version": "MON-0001",
+    "exported_at": "2026-12-10",
+    "notes": "Каталог монетизації софт-лончу (Агент E, 10.12.2026). Погоджено людиною 10.12. Опис і правила: проєкт claude/monetization-research-2026-12-08.md §8. productId/passId = 0, поки товари не створені в Creator Dashboard. robux — лише запасна ціна для UI, показувати ціну з GetProductInfoAsync. shop_hard.json — стара заглушка, прибрати, коли J переведе магазин на цей файл. Нагороди календаря й лідерборду бустерами тут, бо daily_rewards.json ще не знає kind booster."
+  },
+  "soft_per_robux": 25,
+  "products": [
+    {
+      "id": "starter",
+      "kind": "product",
+      "productId": 0,
+      "robux": 99,
+      "title": "mon.starter.title",
+      "grant": [
+        {
+          "kind": "soft",
+          "amount": 3000
+        },
+        {
+          "kind": "booster",
+          "id": "econ",
+          "amount": 1
+        },
+        {
+          "kind": "booster",
+          "id": "wisps",
+          "amount": 1
+        },
+        {
+          "kind": "booster",
+          "id": "team",
+          "amount": 1
+        },
+        {
+          "kind": "skin",
+          "id": "fx_hit_first_blood"
+        }
+      ],
+      "once": true,
+      "shop": "store",
+      "show": {
+        "popup_after_first_run": true,
+        "popup_on_room_unlock": "room2"
+      }
+    },
+    {
+      "id": "explorer",
+      "kind": "product",
+      "productId": 0,
+      "robux": 349,
+      "title": "mon.explorer.title",
+      "grant": [
+        {
+          "kind": "soft",
+          "amount": 10000
+        },
+        {
+          "kind": "booster",
+          "id": "econ",
+          "amount": 3
+        },
+        {
+          "kind": "booster",
+          "id": "wisps",
+          "amount": 3
+        },
+        {
+          "kind": "booster",
+          "id": "team",
+          "amount": 3
+        },
+        {
+          "kind": "skin",
+          "id": "tommy_explorer"
+        }
+      ],
+      "once": true,
+      "shop": "store",
+      "requires": {
+        "room_unlocked": "room3"
+      },
+      "show": {
+        "popup_on_room_unlock": "room3"
+      }
+    },
+    {
+      "id": "soft_s",
+      "kind": "product",
+      "productId": 0,
+      "robux": 99,
+      "title": "mon.soft_s.title",
+      "grant": [
+        {
+          "kind": "soft",
+          "amount": 2500
+        }
+      ],
+      "shop": "store"
+    },
+    {
+      "id": "soft_m",
+      "kind": "product",
+      "productId": 0,
+      "robux": 249,
+      "title": "mon.soft_m.title",
+      "grant": [
+        {
+          "kind": "soft",
+          "amount": 7000
+        }
+      ],
+      "shop": "store"
+    },
+    {
+      "id": "soft_l",
+      "kind": "product",
+      "productId": 0,
+      "robux": 499,
+      "title": "mon.soft_l.title",
+      "grant": [
+        {
+          "kind": "soft",
+          "amount": 15000
+        }
+      ],
+      "shop": "store"
+    },
+    {
+      "id": "soft_xl",
+      "kind": "product",
+      "productId": 0,
+      "robux": 999,
+      "title": "mon.soft_xl.title",
+      "grant": [
+        {
+          "kind": "soft",
+          "amount": 33000
+        }
+      ],
+      "shop": "store"
+    },
+    {
+      "id": "booster_econ_1",
+      "kind": "product",
+      "productId": 0,
+      "robux": 39,
+      "title": "mon.booster_econ_1.title",
+      "grant": [
+        {
+          "kind": "booster",
+          "id": "econ",
+          "amount": 1
+        }
+      ],
+      "shop": "store",
+      "door_phase": true
+    },
+    {
+      "id": "booster_econ_3",
+      "kind": "product",
+      "productId": 0,
+      "robux": 99,
+      "title": "mon.booster_econ_3.title",
+      "grant": [
+        {
+          "kind": "booster",
+          "id": "econ",
+          "amount": 3
+        }
+      ],
+      "shop": "store",
+      "door_phase": false
+    },
+    {
+      "id": "booster_econ_10",
+      "kind": "product",
+      "productId": 0,
+      "robux": 299,
+      "title": "mon.booster_econ_10.title",
+      "grant": [
+        {
+          "kind": "booster",
+          "id": "econ",
+          "amount": 10
+        }
+      ],
+      "shop": "store",
+      "door_phase": false
+    },
+    {
+      "id": "booster_wisps_1",
+      "kind": "product",
+      "productId": 0,
+      "robux": 39,
+      "title": "mon.booster_wisps_1.title",
+      "grant": [
+        {
+          "kind": "booster",
+          "id": "wisps",
+          "amount": 1
+        }
+      ],
+      "shop": "store",
+      "door_phase": true
+    },
+    {
+      "id": "booster_wisps_3",
+      "kind": "product",
+      "productId": 0,
+      "robux": 99,
+      "title": "mon.booster_wisps_3.title",
+      "grant": [
+        {
+          "kind": "booster",
+          "id": "wisps",
+          "amount": 3
+        }
+      ],
+      "shop": "store",
+      "door_phase": false
+    },
+    {
+      "id": "booster_wisps_10",
+      "kind": "product",
+      "productId": 0,
+      "robux": 299,
+      "title": "mon.booster_wisps_10.title",
+      "grant": [
+        {
+          "kind": "booster",
+          "id": "wisps",
+          "amount": 10
+        }
+      ],
+      "shop": "store",
+      "door_phase": false
+    },
+    {
+      "id": "booster_team_1",
+      "kind": "product",
+      "productId": 0,
+      "robux": 49,
+      "title": "mon.booster_team_1.title",
+      "grant": [
+        {
+          "kind": "booster",
+          "id": "team",
+          "amount": 1
+        }
+      ],
+      "shop": "store",
+      "door_phase": true
+    },
+    {
+      "id": "booster_team_3",
+      "kind": "product",
+      "productId": 0,
+      "robux": 129,
+      "title": "mon.booster_team_3.title",
+      "grant": [
+        {
+          "kind": "booster",
+          "id": "team",
+          "amount": 3
+        }
+      ],
+      "shop": "store",
+      "door_phase": false
+    },
+    {
+      "id": "booster_team_10",
+      "kind": "product",
+      "productId": 0,
+      "robux": 379,
+      "title": "mon.booster_team_10.title",
+      "grant": [
+        {
+          "kind": "booster",
+          "id": "team",
+          "amount": 10
+        }
+      ],
+      "shop": "store",
+      "door_phase": false
+    },
+    {
+      "id": "booster_mix",
+      "kind": "product",
+      "productId": 0,
+      "robux": 249,
+      "title": "mon.booster_mix.title",
+      "grant": [
+        {
+          "kind": "booster",
+          "id": "econ",
+          "amount": 3
+        },
+        {
+          "kind": "booster",
+          "id": "wisps",
+          "amount": 3
+        },
+        {
+          "kind": "booster",
+          "id": "team",
+          "amount": 3
+        }
+      ],
+      "shop": "store"
+    },
+    {
+      "id": "unlock_bow",
+      "kind": "product",
+      "productId": 0,
+      "robux": 25,
+      "title": "mon.unlock_bow.title",
+      "grant": [
+        {
+          "kind": "weapon",
+          "id": "bow"
+        }
+      ],
+      "shop": "arsenal",
+      "requires": {
+        "max_tier_offset": 1
+      }
+    },
+    {
+      "id": "unlock_revolver",
+      "kind": "product",
+      "productId": 0,
+      "robux": 49,
+      "title": "mon.unlock_revolver.title",
+      "grant": [
+        {
+          "kind": "weapon",
+          "id": "revolver"
+        }
+      ],
+      "shop": "arsenal",
+      "requires": {
+        "max_tier_offset": 1
+      }
+    },
+    {
+      "id": "unlock_shotgun",
+      "kind": "product",
+      "productId": 0,
+      "robux": 59,
+      "title": "mon.unlock_shotgun.title",
+      "grant": [
+        {
+          "kind": "weapon",
+          "id": "shotgun"
+        }
+      ],
+      "shop": "arsenal",
+      "requires": {
+        "max_tier_offset": 1
+      }
+    },
+    {
+      "id": "unlock_tommy",
+      "kind": "product",
+      "productId": 0,
+      "robux": 129,
+      "title": "mon.unlock_tommy.title",
+      "grant": [
+        {
+          "kind": "weapon",
+          "id": "tommy"
+        }
+      ],
+      "shop": "arsenal",
+      "requires": {
+        "max_tier_offset": 1
+      }
+    },
+    {
+      "id": "unlock_crossbow",
+      "kind": "product",
+      "productId": 0,
+      "robux": 159,
+      "title": "mon.unlock_crossbow.title",
+      "grant": [
+        {
+          "kind": "weapon",
+          "id": "crossbow"
+        }
+      ],
+      "shop": "arsenal",
+      "requires": {
+        "max_tier_offset": 1
+      }
+    },
+    {
+      "id": "unlock_energygun",
+      "kind": "product",
+      "productId": 0,
+      "robux": 199,
+      "title": "mon.unlock_energygun.title",
+      "grant": [
+        {
+          "kind": "weapon",
+          "id": "energygun"
+        }
+      ],
+      "shop": "arsenal",
+      "requires": {
+        "max_tier_offset": 1
+      }
+    },
+    {
+      "id": "unlock_voodoo",
+      "kind": "product",
+      "productId": 0,
+      "robux": 329,
+      "title": "mon.unlock_voodoo.title",
+      "grant": [
+        {
+          "kind": "weapon",
+          "id": "voodoo"
+        }
+      ],
+      "shop": "arsenal",
+      "requires": {
+        "max_tier_offset": 1
+      }
+    },
+    {
+      "id": "skin_tommy_explorer",
+      "kind": "product",
+      "productId": 0,
+      "robux": 149,
+      "title": "mon.skin_tommy_explorer.title",
+      "grant": [
+        {
+          "kind": "skin",
+          "id": "tommy_explorer"
+        }
+      ],
+      "once": true,
+      "shop": "store"
+    }
+  ],
+  "passes": [
+    {
+      "id": "vip",
+      "kind": "pass",
+      "passId": 0,
+      "robux": 299,
+      "title": "mon.vip.title",
+      "effects": {
+        "run_soft_bonus": 0.25,
+        "bonus_stacking": "additive",
+        "daily_soft_mult": 1.5,
+        "daily_booster": "econ",
+        "daily_booster_cap": 7,
+        "skin": "fx_trail_gold",
+        "chat_tag": "VIP"
+      }
+    }
+  ],
+  "boosters": {
+    "econ": {
+      "title": "mon.booster.econ",
+      "scope": "self",
+      "soft_mult_add": 1.0
+    },
+    "wisps": {
+      "title": "mon.booster.wisps",
+      "scope": "self",
+      "start_wisps_add": 150
+    },
+    "team": {
+      "title": "mon.booster.team",
+      "scope": "team",
+      "one_per_team": true,
+      "trap_damage_mult": 1.15
+    }
+  },
+  "booster_rules": {
+    "activate_phase": "door",
+    "max_per_type_per_run": 1,
+    "consume_on": "wave1_start",
+    "refund_on_loss": false
+  },
+  "skins": {
+    "fx_hit_first_blood": {
+      "kind": "hit_fx",
+      "weapons": "all",
+      "source": "starter"
+    },
+    "fx_trail_gold": {
+      "kind": "trail",
+      "weapons": "all",
+      "source": "vip"
+    },
+    "tommy_explorer": {
+      "kind": "weapon_skin",
+      "weapon": "tommy",
+      "source": "store"
+    }
+  },
+  "calendar_boosters": {
+    "cycle_days": {
+      "2": [
+        {
+          "kind": "booster",
+          "id": "wisps",
+          "amount": 1
+        }
+      ],
+      "4": [
+        {
+          "kind": "booster",
+          "id": "team",
+          "amount": 1
+        }
+      ],
+      "6": [
+        {
+          "kind": "booster",
+          "id": "econ",
+          "amount": 1
+        }
+      ]
+    },
+    "milestones": {
+      "6": [
+        {
+          "kind": "booster",
+          "id": "econ",
+          "amount": 1
+        },
+        {
+          "kind": "booster",
+          "id": "wisps",
+          "amount": 1
+        },
+        {
+          "kind": "booster",
+          "id": "team",
+          "amount": 1
+        }
+      ],
+      "15": [
+        {
+          "kind": "booster",
+          "id": "econ",
+          "amount": 2
+        },
+        {
+          "kind": "booster",
+          "id": "wisps",
+          "amount": 2
+        },
+        {
+          "kind": "booster",
+          "id": "team",
+          "amount": 2
+        }
+      ],
+      "30": [
+        {
+          "kind": "booster",
+          "id": "econ",
+          "amount": 3
+        },
+        {
+          "kind": "booster",
+          "id": "wisps",
+          "amount": 3
+        },
+        {
+          "kind": "booster",
+          "id": "team",
+          "amount": 3
+        }
+      ]
+    }
+  },
+  "leaderboard_rewards": {
+    "board": "LeaderboardWeekly",
+    "payout": "monday_utc",
+    "tiers": [
+      {
+        "top": 10,
+        "grant": [
+          {
+            "kind": "booster",
+            "id": "econ",
+            "amount": 5
+          },
+          {
+            "kind": "booster",
+            "id": "wisps",
+            "amount": 5
+          },
+          {
+            "kind": "booster",
+            "id": "team",
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "top": 100,
+        "grant": [
+          {
+            "kind": "booster",
+            "id": "econ",
+            "amount": 3
+          },
+          {
+            "kind": "booster",
+            "id": "wisps",
+            "amount": 3
+          },
+          {
+            "kind": "booster",
+            "id": "team",
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "top": 1000,
+        "grant": [
+          {
+            "kind": "booster",
+            "id": "econ",
+            "amount": 1
+          },
+          {
+            "kind": "booster",
+            "id": "wisps",
+            "amount": 1
+          },
+          {
+            "kind": "booster",
+            "id": "team",
+            "amount": 1
+          }
+        ]
+      }
+    ]
+  },
+  "private_server": {
+    "robux_per_month": 99
+  },
+  "rewarded_video": {
+    "enabled": false,
+    "run_reward_mult": 2,
+    "daily_limit": 3,
+    "min_age": 13,
+    "exclusive_with": "econ"
+  }
+}
