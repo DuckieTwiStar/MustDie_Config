@@ -4179,6 +4179,96 @@
    "pt-pt": "Detalhes",
    "pt-br": "Detalhes",
    "uk": "Детальніше"
+  },
+  "mon.arsenal.unlock_now": {
+   "en": "or Unlock now · {price}",
+   "de": "oder jetzt freischalten · {price}",
+   "fr": "ou débloquer maintenant · {price}",
+   "it": "o sblocca ora · {price}",
+   "es": "o desbloquear ya · {price}",
+   "pt-pt": "ou desbloquear já · {price}",
+   "pt-br": "ou desbloquear agora · {price}",
+   "uk": "або відкрити зараз · {price}"
+  },
+  "mon.arsenal.top_up": {
+   "en": "Top up",
+   "de": "Aufladen",
+   "fr": "Recharger",
+   "it": "Ricarica",
+   "es": "Recargar",
+   "pt-pt": "Carregar",
+   "pt-br": "Recarregar",
+   "uk": "Поповнити"
+  },
+  "mon.popup.starter_first_run": {
+   "en": "Great start! A pack to go further",
+   "de": "Toller Start! Ein Paket für den nächsten Schritt",
+   "fr": "Bon début ! Un pack pour aller plus loin",
+   "it": "Ottimo inizio! Un pacchetto per andare avanti",
+   "es": "¡Gran comienzo! Un paquete para llegar más lejos",
+   "pt-pt": "Ótimo começo! Um pack para ires mais longe",
+   "pt-br": "Ótimo começo! Um pacote para ir mais longe",
+   "uk": "Гарний старт! Набір, щоб піти далі"
+  },
+  "mon.popup.starter_room2": {
+   "en": "Room 2 is open — get ready",
+   "de": "Raum 2 ist offen – mach dich bereit",
+   "fr": "La salle 2 est ouverte, prépare-toi",
+   "it": "La stanza 2 è aperta, preparati",
+   "es": "La sala 2 está abierta, prepárate",
+   "pt-pt": "A sala 2 está aberta, prepara-te",
+   "pt-br": "A sala 2 está aberta, prepare-se",
+   "uk": "Кімната 2 відкрита — підготуйся"
+  },
+  "mon.popup.explorer_room3": {
+   "en": "Room 3 is open! Gear up",
+   "de": "Raum 3 ist offen! Rüste dich aus",
+   "fr": "La salle 3 est ouverte ! Équipe-toi",
+   "it": "La stanza 3 è aperta! Equipaggiati",
+   "es": "¡La sala 3 está abierta! Equípate",
+   "pt-pt": "A sala 3 está aberta! Equipa-te",
+   "pt-br": "A sala 3 está aberta! Equipe-se",
+   "uk": "Кімната 3 відкрита! Спорядись"
+  },
+  "mon.popup.one_per_player": {
+   "en": "One per player",
+   "de": "Einmal pro Spieler",
+   "fr": "Un par joueur",
+   "it": "Uno per giocatore",
+   "es": "Uno por jugador",
+   "pt-pt": "Um por jogador",
+   "pt-br": "Um por jogador",
+   "uk": "Один на гравця"
+  },
+  "mon.popup.not_now": {
+   "en": "Not now",
+   "de": "Nicht jetzt",
+   "fr": "Pas maintenant",
+   "it": "Non ora",
+   "es": "Ahora no",
+   "pt-pt": "Agora não",
+   "pt-br": "Agora não",
+   "uk": "Не зараз"
+  },
+  "mon.popup.view": {
+   "en": "View · {price}",
+   "de": "Ansehen · {price}",
+   "fr": "Voir · {price}",
+   "it": "Vedi · {price}",
+   "es": "Ver · {price}",
+   "pt-pt": "Ver · {price}",
+   "pt-br": "Ver · {price}",
+   "uk": "Переглянути · {price}"
+  },
+  "mon.explorer.row_boosters": {
+   "en": "3 of each booster",
+   "de": "3 von jedem Booster",
+   "fr": "3 de chaque booster",
+   "it": "3 di ogni booster",
+   "es": "3 de cada potenciador",
+   "pt-pt": "3 de cada potenciador",
+   "pt-br": "3 de cada potencializador",
+   "uk": "По 3 кожного бустера"
   }
  }
 }

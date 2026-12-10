@@ -420,6 +420,15 @@ local strings: { [string]: string } = {
 	["room.boosters.team_short"] = "+15% trap damage, team",
 	["room.boosters.team_effect"] = "+15% trap damage for the team",
 	["room.results.vip_details"] = "Details",
+	["mon.arsenal.unlock_now"] = "or Unlock now · {price}",
+	["mon.arsenal.top_up"] = "Top up",
+	["mon.popup.starter_first_run"] = "Great start! A pack to go further",
+	["mon.popup.starter_room2"] = "Room 2 is open — get ready",
+	["mon.popup.explorer_room3"] = "Room 3 is open! Gear up",
+	["mon.popup.one_per_player"] = "One per player",
+	["mon.popup.not_now"] = "Not now",
+	["mon.popup.view"] = "View · {price}",
+	["mon.explorer.row_boosters"] = "3 of each booster",
 }
 
 return table.freeze(strings)
