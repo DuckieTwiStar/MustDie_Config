@@ -3499,6 +3499,686 @@
    "pt-pt": "Guardião",
    "pt-br": "Guardião",
    "uk": "Вартовий"
+  },
+  "room.boosters.wisps_short": {
+   "en": "+150 wisps now",
+   "de": "+150 Irrlichter jetzt",
+   "fr": "+150 feux follets maintenant",
+   "it": "+150 fuochi fatui ora",
+   "es": "+150 fuegos fatuos ahora",
+   "pt-pt": "+150 fogos-fátuos agora",
+   "pt-br": "+150 fogos-fátuos agora",
+   "uk": "+150 вогників одразу"
+  },
+  "mon.starter.title": {
+   "en": "Starter Pack",
+   "de": "Starterpaket",
+   "fr": "Pack de départ",
+   "it": "Pacchetto iniziale",
+   "es": "Paquete inicial",
+   "pt-pt": "Pack inicial",
+   "pt-br": "Pacote inicial",
+   "uk": "Стартовий набір"
+  },
+  "mon.explorer.title": {
+   "en": "Explorer Pack",
+   "de": "Entdeckerpaket",
+   "fr": "Pack d'explorateur",
+   "it": "Pacchetto esploratore",
+   "es": "Paquete de explorador",
+   "pt-pt": "Pack de explorador",
+   "pt-br": "Pacote de explorador",
+   "uk": "Набір дослідника"
+  },
+  "mon.vip.title": {
+   "en": "VIP",
+   "de": "VIP",
+   "fr": "VIP",
+   "it": "VIP",
+   "es": "VIP",
+   "pt-pt": "VIP",
+   "pt-br": "VIP",
+   "uk": "VIP"
+  },
+  "mon.soft_s.title": {
+   "en": "Handful of Coins",
+   "de": "Handvoll Münzen",
+   "fr": "Poignée de pièces",
+   "it": "Manciata di monete",
+   "es": "Puñado de monedas",
+   "pt-pt": "Mão-cheia de moedas",
+   "pt-br": "Punhado de moedas",
+   "uk": "Жменя монет"
+  },
+  "mon.soft_m.title": {
+   "en": "Pouch of Coins",
+   "de": "Münzbeutel",
+   "fr": "Bourse de pièces",
+   "it": "Borsellino di monete",
+   "es": "Bolsa de monedas",
+   "pt-pt": "Bolsa de moedas",
+   "pt-br": "Bolsa de moedas",
+   "uk": "Мішечок монет"
+  },
+  "mon.soft_l.title": {
+   "en": "Chest of Coins",
+   "de": "Münztruhe",
+   "fr": "Coffre de pièces",
+   "it": "Forziere di monete",
+   "es": "Cofre de monedas",
+   "pt-pt": "Baú de moedas",
+   "pt-br": "Baú de moedas",
+   "uk": "Скриня монет"
+  },
+  "mon.soft_xl.title": {
+   "en": "Coin Treasury",
+   "de": "Münzschatz",
+   "fr": "Trésor de pièces",
+   "it": "Tesoro di monete",
+   "es": "Tesoro de monedas",
+   "pt-pt": "Tesouro de moedas",
+   "pt-br": "Tesouro de moedas",
+   "uk": "Скарбниця монет"
+  },
+  "mon.booster.econ": {
+   "en": "Coin Piggy",
+   "de": "Münzschwein",
+   "fr": "Cochon à pièces",
+   "it": "Porcellino delle monete",
+   "es": "Cerdito de monedas",
+   "pt-pt": "Mealheiro de moedas",
+   "pt-br": "Cofrinho de moedas",
+   "uk": "Скарбничка"
+  },
+  "mon.booster_econ_1.title": {
+   "en": "Coin Piggy",
+   "de": "Münzschwein",
+   "fr": "Cochon à pièces",
+   "it": "Porcellino delle monete",
+   "es": "Cerdito de monedas",
+   "pt-pt": "Mealheiro de moedas",
+   "pt-br": "Cofrinho de moedas",
+   "uk": "Скарбничка"
+  },
+  "mon.booster_econ_3.title": {
+   "en": "Coin Piggy ×3",
+   "de": "Münzschwein ×3",
+   "fr": "Cochon à pièces ×3",
+   "it": "Porcellino delle monete ×3",
+   "es": "Cerdito de monedas ×3",
+   "pt-pt": "Mealheiro de moedas ×3",
+   "pt-br": "Cofrinho de moedas ×3",
+   "uk": "Скарбничка ×3"
+  },
+  "mon.booster_econ_10.title": {
+   "en": "Coin Piggy ×10",
+   "de": "Münzschwein ×10",
+   "fr": "Cochon à pièces ×10",
+   "it": "Porcellino delle monete ×10",
+   "es": "Cerdito de monedas ×10",
+   "pt-pt": "Mealheiro de moedas ×10",
+   "pt-br": "Cofrinho de moedas ×10",
+   "uk": "Скарбничка ×10"
+  },
+  "mon.booster.wisps": {
+   "en": "Wisp Stash",
+   "de": "Irrlicht-Vorrat",
+   "fr": "Réserve de feux follets",
+   "it": "Scorta di fuochi fatui",
+   "es": "Reserva de fuegos fatuos",
+   "pt-pt": "Reserva de fogos-fátuos",
+   "pt-br": "Estoque de fogos-fátuos",
+   "uk": "Запас вогників"
+  },
+  "mon.booster_wisps_1.title": {
+   "en": "Wisp Stash",
+   "de": "Irrlicht-Vorrat",
+   "fr": "Réserve de feux follets",
+   "it": "Scorta di fuochi fatui",
+   "es": "Reserva de fuegos fatuos",
+   "pt-pt": "Reserva de fogos-fátuos",
+   "pt-br": "Estoque de fogos-fátuos",
+   "uk": "Запас вогників"
+  },
+  "mon.booster_wisps_3.title": {
+   "en": "Wisp Stash ×3",
+   "de": "Irrlicht-Vorrat ×3",
+   "fr": "Réserve de feux follets ×3",
+   "it": "Scorta di fuochi fatui ×3",
+   "es": "Reserva de fuegos fatuos ×3",
+   "pt-pt": "Reserva de fogos-fátuos ×3",
+   "pt-br": "Estoque de fogos-fátuos ×3",
+   "uk": "Запас вогників ×3"
+  },
+  "mon.booster_wisps_10.title": {
+   "en": "Wisp Stash ×10",
+   "de": "Irrlicht-Vorrat ×10",
+   "fr": "Réserve de feux follets ×10",
+   "it": "Scorta di fuochi fatui ×10",
+   "es": "Reserva de fuegos fatuos ×10",
+   "pt-pt": "Reserva de fogos-fátuos ×10",
+   "pt-br": "Estoque de fogos-fátuos ×10",
+   "uk": "Запас вогників ×10"
+  },
+  "mon.booster.team": {
+   "en": "Battle Cry",
+   "de": "Kampfschrei",
+   "fr": "Cri de guerre",
+   "it": "Grido di battaglia",
+   "es": "Grito de guerra",
+   "pt-pt": "Grito de guerra",
+   "pt-br": "Grito de guerra",
+   "uk": "Бойовий клич"
+  },
+  "mon.booster_team_1.title": {
+   "en": "Battle Cry",
+   "de": "Kampfschrei",
+   "fr": "Cri de guerre",
+   "it": "Grido di battaglia",
+   "es": "Grito de guerra",
+   "pt-pt": "Grito de guerra",
+   "pt-br": "Grito de guerra",
+   "uk": "Бойовий клич"
+  },
+  "mon.booster_team_3.title": {
+   "en": "Battle Cry ×3",
+   "de": "Kampfschrei ×3",
+   "fr": "Cri de guerre ×3",
+   "it": "Grido di battaglia ×3",
+   "es": "Grito de guerra ×3",
+   "pt-pt": "Grito de guerra ×3",
+   "pt-br": "Grito de guerra ×3",
+   "uk": "Бойовий клич ×3"
+  },
+  "mon.booster_team_10.title": {
+   "en": "Battle Cry ×10",
+   "de": "Kampfschrei ×10",
+   "fr": "Cri de guerre ×10",
+   "it": "Grido di battaglia ×10",
+   "es": "Grito de guerra ×10",
+   "pt-pt": "Grito de guerra ×10",
+   "pt-br": "Grito de guerra ×10",
+   "uk": "Бойовий клич ×10"
+  },
+  "mon.booster_mix.title": {
+   "en": "A Bit of Everything",
+   "de": "Von allem etwas",
+   "fr": "Un peu de tout",
+   "it": "Un po' di tutto",
+   "es": "Un poco de todo",
+   "pt-pt": "Um pouco de tudo",
+   "pt-br": "Um pouco de tudo",
+   "uk": "Всього потроху"
+  },
+  "mon.unlock_bow.title": {
+   "en": "Unlock Bow",
+   "de": "Bogen freischalten",
+   "fr": "Débloquer : Arc",
+   "it": "Sblocca Arco",
+   "es": "Desbloquear Arco",
+   "pt-pt": "Desbloquear Arco",
+   "pt-br": "Desbloquear Arco",
+   "uk": "Відкрити: Лук"
+  },
+  "mon.unlock_revolver.title": {
+   "en": "Unlock Revolver",
+   "de": "Revolver freischalten",
+   "fr": "Débloquer : Revolver",
+   "it": "Sblocca Revolver",
+   "es": "Desbloquear Revólver",
+   "pt-pt": "Desbloquear Revólver",
+   "pt-br": "Desbloquear Revólver",
+   "uk": "Відкрити: Револьвер"
+  },
+  "mon.unlock_shotgun.title": {
+   "en": "Unlock Shotgun",
+   "de": "Schrotflinte freischalten",
+   "fr": "Débloquer : Fusil à pompe",
+   "it": "Sblocca Fucile a pompa",
+   "es": "Desbloquear Escopeta",
+   "pt-pt": "Desbloquear Caçadeira",
+   "pt-br": "Desbloquear Escopeta",
+   "uk": "Відкрити: Дробовик"
+  },
+  "mon.unlock_tommy.title": {
+   "en": "Unlock Tommy Gun",
+   "de": "Tommy Gun freischalten",
+   "fr": "Débloquer : Mitraillette Thompson",
+   "it": "Sblocca Mitra Thompson",
+   "es": "Desbloquear Metralleta Thompson",
+   "pt-pt": "Desbloquear Metralhadora Thompson",
+   "pt-br": "Desbloquear Metralhadora Thompson",
+   "uk": "Відкрити: Автомат Томпсона"
+  },
+  "mon.unlock_crossbow.title": {
+   "en": "Unlock Demon Hunter",
+   "de": "Dämonenjäger freischalten",
+   "fr": "Débloquer : Chasseur de démons",
+   "it": "Sblocca Cacciatore di demoni",
+   "es": "Desbloquear Cazademonios",
+   "pt-pt": "Desbloquear Caçador de Demónios",
+   "pt-br": "Desbloquear Caçador de Demônios",
+   "uk": "Відкрити: Мисливець на демонів"
+  },
+  "mon.unlock_energygun.title": {
+   "en": "Unlock Energy Gun",
+   "de": "Energiekanone freischalten",
+   "fr": "Débloquer : Canon à énergie",
+   "it": "Sblocca Cannone a energia",
+   "es": "Desbloquear Cañón de energía",
+   "pt-pt": "Desbloquear Canhão de Energia",
+   "pt-br": "Desbloquear Canhão de Energia",
+   "uk": "Відкрити: Енергогармата"
+  },
+  "mon.unlock_voodoo.title": {
+   "en": "Unlock Voodoo Doll",
+   "de": "Voodoo-Puppe freischalten",
+   "fr": "Débloquer : Poupée vaudou",
+   "it": "Sblocca Bambola voodoo",
+   "es": "Desbloquear Muñeco vudú",
+   "pt-pt": "Desbloquear Boneco Vudu",
+   "pt-br": "Desbloquear Boneco de Vodu",
+   "uk": "Відкрити: Лялька вуду"
+  },
+  "mon.skin_tommy_explorer.title": {
+   "en": "Tommy: Temple Find",
+   "de": "Tommy: Tempelfund",
+   "fr": "Tommy : Trésor du temple",
+   "it": "Tommy: Reperto del tempio",
+   "es": "Tommy: Hallazgo del templo",
+   "pt-pt": "Tommy: Achado do templo",
+   "pt-br": "Tommy: Achado do templo",
+   "uk": "Томмі: Знахідка з храму"
+  },
+  "mon.skin.fx_hit_first_blood.title": {
+   "en": "Rainbow Hit",
+   "de": "Regenbogentreffer",
+   "fr": "Impact arc-en-ciel",
+   "it": "Colpo arcobaleno",
+   "es": "Impacto arcoíris",
+   "pt-pt": "Impacto arco-íris",
+   "pt-br": "Impacto arco-íris",
+   "uk": "Райдужне влучання"
+  },
+  "mon.skin.fx_trail_gold.title": {
+   "en": "Golden Trail",
+   "de": "Goldene Spur",
+   "fr": "Traînée dorée",
+   "it": "Scia dorata",
+   "es": "Estela dorada",
+   "pt-pt": "Rasto dourado",
+   "pt-br": "Rastro dourado",
+   "uk": "Золотий слід"
+  },
+  "mon.booster.econ.desc": {
+   "en": "×2 coins for one run. Use it in a room before wave 1.",
+   "de": "×2 Münzen für eine Runde. Vor Welle 1 im Raum benutzen.",
+   "fr": "×2 pièces pour une partie. À utiliser dans une salle avant la vague 1.",
+   "it": "×2 monete per una partita. Usalo in una stanza prima dell'ondata 1.",
+   "es": "×2 monedas en una partida. Úsalo en una sala antes de la oleada 1.",
+   "pt-pt": "×2 moedas numa partida. Usa-o numa sala antes da vaga 1.",
+   "pt-br": "×2 moedas em uma partida. Use em uma sala antes da onda 1.",
+   "uk": "×2 монет за один забіг. Увімкни в кімнаті до першої хвилі."
+  },
+  "mon.booster.wisps.desc": {
+   "en": "+150 wisps at the start of a run for more traps.",
+   "de": "+150 Irrlichter zu Rundenbeginn für mehr Fallen.",
+   "fr": "+150 feux follets au début de la partie pour plus de pièges.",
+   "it": "+150 fuochi fatui all'inizio della partita per più trappole.",
+   "es": "+150 fuegos fatuos al empezar la partida para más trampas.",
+   "pt-pt": "+150 fogos-fátuos no início da partida para mais armadilhas.",
+   "pt-br": "+150 fogos-fátuos no início da partida para mais armadilhas.",
+   "uk": "+150 вогників на старті забігу для більше пасток."
+  },
+  "mon.booster.team.desc": {
+   "en": "+15% trap damage for the whole team. One per team.",
+   "de": "+15 % Fallenschaden für das ganze Team. Einer pro Team.",
+   "fr": "+15 % de dégâts des pièges pour toute l'équipe. Un par équipe.",
+   "it": "+15% danni delle trappole per tutta la squadra. Uno per squadra.",
+   "es": "+15 % de daño de trampas para todo el equipo. Uno por equipo.",
+   "pt-pt": "+15% de dano das armadilhas para toda a equipa. Um por equipa.",
+   "pt-br": "+15% de dano das armadilhas para todo o time. Um por time.",
+   "uk": "+15% шкоди пасток для всієї команди. Один на команду."
+  },
+  "mon.booster_mix.desc": {
+   "en": "3 of each booster in one pack.",
+   "de": "3 von jedem Booster in einem Paket.",
+   "fr": "3 de chaque booster dans un pack.",
+   "it": "3 di ogni booster in un pacchetto.",
+   "es": "3 de cada potenciador en un paquete.",
+   "pt-pt": "3 de cada potenciador num pack.",
+   "pt-br": "3 de cada potencializador em um pacote.",
+   "uk": "По 3 кожного бустера в одному наборі."
+  },
+  "mon.shop.pack_of": {
+   "en": "Pack of {n}",
+   "de": "Paket mit {n}",
+   "fr": "Pack de {n}",
+   "it": "Pacchetto da {n}",
+   "es": "Paquete de {n}",
+   "pt-pt": "Pack de {n}",
+   "pt-br": "Pacote com {n}",
+   "uk": "Набір із {n}"
+  },
+  "mon.starter.desc": {
+   "en": "Everything to get going. One per player.",
+   "de": "Alles für den Start. Einmal pro Spieler.",
+   "fr": "Tout pour bien démarrer. Un par joueur.",
+   "it": "Tutto per iniziare. Uno per giocatore.",
+   "es": "Todo para empezar. Uno por jugador.",
+   "pt-pt": "Tudo para começar. Um por jogador.",
+   "pt-br": "Tudo para começar. Um por jogador.",
+   "uk": "Усе для старту. Один на гравця."
+  },
+  "mon.starter.row_coins": {
+   "en": "{n} coins",
+   "de": "{n} Münzen",
+   "fr": "{n} pièces",
+   "it": "{n} monete",
+   "es": "{n} monedas",
+   "pt-pt": "{n} moedas",
+   "pt-br": "{n} moedas",
+   "uk": "{n} монет"
+  },
+  "mon.starter.row_coins_desc": {
+   "en": "Spend in the Merchant on weapons and upgrades",
+   "de": "Beim Händler für Waffen und Upgrades ausgeben",
+   "fr": "À dépenser chez le marchand en armes et améliorations",
+   "it": "Da spendere dal mercante per armi e potenziamenti",
+   "es": "Gástalas en el mercader en armas y mejoras",
+   "pt-pt": "Gasta no mercador em armas e melhorias",
+   "pt-br": "Gaste no mercador em armas e melhorias",
+   "uk": "Витрачай у торговця на зброю і прокачку"
+  },
+  "mon.starter.row_boosters": {
+   "en": "1 of each booster",
+   "de": "1 von jedem Booster",
+   "fr": "1 de chaque booster",
+   "it": "1 di ogni booster",
+   "es": "1 de cada potenciador",
+   "pt-pt": "1 de cada potenciador",
+   "pt-br": "1 de cada potencializador",
+   "uk": "По 1 кожного бустера"
+  },
+  "mon.starter.row_boosters_desc": {
+   "en": "Coin Piggy, Wisp Stash and Battle Cry",
+   "de": "Münzschwein, Irrlicht-Vorrat und Kampfschrei",
+   "fr": "Cochon à pièces, réserve de feux follets et cri de guerre",
+   "it": "Porcellino delle monete, scorta di fuochi fatui e grido di battaglia",
+   "es": "Cerdito de monedas, reserva de fuegos fatuos y grito de guerra",
+   "pt-pt": "Mealheiro de moedas, reserva de fogos-fátuos e grito de guerra",
+   "pt-br": "Cofrinho de moedas, estoque de fogos-fátuos e grito de guerra",
+   "uk": "Скарбничка, запас вогників і бойовий клич"
+  },
+  "mon.skin.hit_desc": {
+   "en": "Hit effect for all your weapons",
+   "de": "Treffereffekt für all deine Waffen",
+   "fr": "Effet d'impact pour toutes tes armes",
+   "it": "Effetto colpo per tutte le tue armi",
+   "es": "Efecto de impacto para todas tus armas",
+   "pt-pt": "Efeito de impacto para todas as tuas armas",
+   "pt-br": "Efeito de impacto para todas as suas armas",
+   "uk": "Ефект влучання для всієї твоєї зброї"
+  },
+  "mon.vip.desc": {
+   "en": "Game Pass, forever. Bonuses add up with boosters.",
+   "de": "Game Pass, für immer. Boni addieren sich mit Boostern.",
+   "fr": "Game Pass, pour toujours. Les bonus s'ajoutent aux boosters.",
+   "it": "Game Pass, per sempre. I bonus si sommano ai booster.",
+   "es": "Game Pass, para siempre. Los bonus se suman a los potenciadores.",
+   "pt-pt": "Game Pass, para sempre. Os bónus somam-se aos potenciadores.",
+   "pt-br": "Game Pass, para sempre. Os bônus se somam aos potencializadores.",
+   "uk": "Game Pass, назавжди. Бонуси додаються до бустерів."
+  },
+  "mon.vip.perk_coins": {
+   "en": "+{n}% coins",
+   "de": "+{n} % Münzen",
+   "fr": "+{n} % de pièces",
+   "it": "+{n}% monete",
+   "es": "+{n} % de monedas",
+   "pt-pt": "+{n}% moedas",
+   "pt-br": "+{n}% moedas",
+   "uk": "+{n}% монет"
+  },
+  "mon.vip.perk_coins_desc": {
+   "en": "After every run, win or lose",
+   "de": "Nach jeder Runde, Sieg oder Niederlage",
+   "fr": "Après chaque partie, victoire ou défaite",
+   "it": "Dopo ogni partita, vinta o persa",
+   "es": "Tras cada partida, ganes o pierdas",
+   "pt-pt": "Após cada partida, ganhes ou percas",
+   "pt-br": "Depois de cada partida, ganhando ou perdendo",
+   "uk": "Після кожного забігу, перемога чи ні"
+  },
+  "mon.vip.perk_piggy": {
+   "en": "Free Coin Piggy",
+   "de": "Gratis Münzschwein",
+   "fr": "Cochon à pièces gratuit",
+   "it": "Porcellino delle monete gratis",
+   "es": "Cerdito de monedas gratis",
+   "pt-pt": "Mealheiro de moedas grátis",
+   "pt-br": "Cofrinho de moedas grátis",
+   "uk": "Безкоштовна скарбничка"
+  },
+  "mon.vip.perk_piggy_desc": {
+   "en": "Every day, while you have fewer than {n}",
+   "de": "Jeden Tag, solange du weniger als {n} hast",
+   "fr": "Chaque jour, tant que tu en as moins de {n}",
+   "it": "Ogni giorno, finché ne hai meno di {n}",
+   "es": "Cada día, mientras tengas menos de {n}",
+   "pt-pt": "Todos os dias, enquanto tiveres menos de {n}",
+   "pt-br": "Todo dia, enquanto você tiver menos de {n}",
+   "uk": "Щодня, поки їх менше ніж {n}"
+  },
+  "mon.vip.perk_trail_desc": {
+   "en": "Golden shots for all weapons",
+   "de": "Goldene Schüsse für alle Waffen",
+   "fr": "Tirs dorés pour toutes les armes",
+   "it": "Colpi dorati per tutte le armi",
+   "es": "Disparos dorados para todas las armas",
+   "pt-pt": "Tiros dourados para todas as armas",
+   "pt-br": "Tiros dourados para todas as armas",
+   "uk": "Золоті постріли для всієї зброї"
+  },
+  "mon.vip.perk_daily": {
+   "en": "Daily reward ×{n}",
+   "de": "Tagesbelohnung ×{n}",
+   "fr": "Récompense quotidienne ×{n}",
+   "it": "Ricompensa giornaliera ×{n}",
+   "es": "Recompensa diaria ×{n}",
+   "pt-pt": "Recompensa diária ×{n}",
+   "pt-br": "Recompensa diária ×{n}",
+   "uk": "Щоденна нагорода ×{n}"
+  },
+  "mon.vip.perk_daily_desc": {
+   "en": "And a gold [VIP] tag in chat",
+   "de": "Und ein goldener [VIP]-Tag im Chat",
+   "fr": "Et un tag [VIP] doré dans le chat",
+   "it": "E un tag [VIP] dorato in chat",
+   "es": "Y una etiqueta [VIP] dorada en el chat",
+   "pt-pt": "E uma etiqueta [VIP] dourada no chat",
+   "pt-br": "E uma tag [VIP] dourada no chat",
+   "uk": "І золотий тег [VIP] у чаті"
+  },
+  "mon.coins.title": {
+   "en": "Coins",
+   "de": "Münzen",
+   "fr": "Pièces",
+   "it": "Monete",
+   "es": "Monedas",
+   "pt-pt": "Moedas",
+   "pt-br": "Moedas",
+   "uk": "Монети"
+  },
+  "mon.coins.desc": {
+   "en": "Bigger packs give more coins for each Robux.",
+   "de": "Größere Pakete geben mehr Münzen pro Robux.",
+   "fr": "Les gros packs donnent plus de pièces par Robux.",
+   "it": "I pacchetti più grandi danno più monete per Robux.",
+   "es": "Los paquetes grandes dan más monedas por Robux.",
+   "pt-pt": "Os packs maiores dão mais moedas por Robux.",
+   "pt-br": "Pacotes maiores dão mais moedas por Robux.",
+   "uk": "Більші набори дають більше монет за кожен Robux."
+  },
+  "mon.coins.bonus": {
+   "en": "+{n}% more",
+   "de": "+{n} % mehr",
+   "fr": "+{n} % en plus",
+   "it": "+{n}% in più",
+   "es": "+{n} % más",
+   "pt-pt": "+{n}% mais",
+   "pt-br": "+{n}% a mais",
+   "uk": "+{n}% більше"
+  },
+  "mon.skins.title": {
+   "en": "Skins",
+   "de": "Skins",
+   "fr": "Skins",
+   "it": "Skin",
+   "es": "Aspectos",
+   "pt-pt": "Skins",
+   "pt-br": "Skins",
+   "uk": "Скіни"
+  },
+  "mon.skins.desc": {
+   "en": "Change the look only. Stats stay the same.",
+   "de": "Nur das Aussehen ändert sich. Die Werte bleiben gleich.",
+   "fr": "Change seulement l'apparence. Les stats restent les mêmes.",
+   "it": "Cambia solo l'aspetto. Le statistiche restano uguali.",
+   "es": "Solo cambia el aspecto. Las estadísticas no cambian.",
+   "pt-pt": "Só muda o aspeto. As estatísticas ficam iguais.",
+   "pt-br": "Só muda a aparência. Os atributos continuam iguais.",
+   "uk": "Змінює лише вигляд. Характеристики ті самі."
+  },
+  "mon.skin.kind_weapon": {
+   "en": "Weapon skin",
+   "de": "Waffenskin",
+   "fr": "Skin d'arme",
+   "it": "Skin arma",
+   "es": "Aspecto de arma",
+   "pt-pt": "Skin de arma",
+   "pt-br": "Skin de arma",
+   "uk": "Скін зброї"
+  },
+  "mon.skin.from_starter": {
+   "en": "From the Starter Pack",
+   "de": "Aus dem Starterpaket",
+   "fr": "Du pack de départ",
+   "it": "Dal pacchetto iniziale",
+   "es": "Del paquete inicial",
+   "pt-pt": "Do pack inicial",
+   "pt-br": "Do pacote inicial",
+   "uk": "Зі стартового набору"
+  },
+  "mon.skin.vip_perk": {
+   "en": "VIP perk",
+   "de": "VIP-Vorteil",
+   "fr": "Avantage VIP",
+   "it": "Vantaggio VIP",
+   "es": "Ventaja VIP",
+   "pt-pt": "Vantagem VIP",
+   "pt-br": "Vantagem VIP",
+   "uk": "Перевага VIP"
+  },
+  "room.boosters.title": {
+   "en": "BOOSTERS FOR THIS RUN",
+   "de": "BOOSTER FÜR DIESE RUNDE",
+   "fr": "BOOSTERS POUR CETTE PARTIE",
+   "it": "BOOSTER PER QUESTA PARTITA",
+   "es": "POTENCIADORES PARA ESTA PARTIDA",
+   "pt-pt": "POTENCIADORES PARA ESTA PARTIDA",
+   "pt-br": "POTENCIALIZADORES PARA ESTA PARTIDA",
+   "uk": "БУСТЕРИ НА ЦЕЙ ЗАБІГ"
+  },
+  "room.boosters.use": {
+   "en": "Use",
+   "de": "Benutzen",
+   "fr": "Utiliser",
+   "it": "Usa",
+   "es": "Usar",
+   "pt-pt": "Usar",
+   "pt-br": "Usar",
+   "uk": "Увімкнути"
+  },
+  "room.boosters.active": {
+   "en": "Active",
+   "de": "Aktiv",
+   "fr": "Actif",
+   "it": "Attivo",
+   "es": "Activo",
+   "pt-pt": "Ativo",
+   "pt-br": "Ativo",
+   "uk": "Увімкнено"
+  },
+  "room.boosters.get_one": {
+   "en": "Get 1",
+   "de": "1 holen",
+   "fr": "En prendre 1",
+   "it": "Prendine 1",
+   "es": "Obtener 1",
+   "pt-pt": "Obter 1",
+   "pt-br": "Pegar 1",
+   "uk": "Отримати 1"
+  },
+  "room.boosters.on_by": {
+   "en": "On by {name}",
+   "de": "Aktiv von {name}",
+   "fr": "Activé par {name}",
+   "it": "Attivato da {name}",
+   "es": "Activado por {name}",
+   "pt-pt": "Ativado por {name}",
+   "pt-br": "Ativado por {name}",
+   "uk": "Увімкнув {name}"
+  },
+  "room.boosters.banner": {
+   "en": "{name} activated {booster}",
+   "de": "{name} hat {booster} aktiviert",
+   "fr": "{name} a activé {booster}",
+   "it": "{name} ha attivato {booster}",
+   "es": "{name} activó {booster}",
+   "pt-pt": "{name} ativou {booster}",
+   "pt-br": "{name} ativou {booster}",
+   "uk": "{name} увімкнув: {booster}"
+  },
+  "room.boosters.econ_short": {
+   "en": "×2 coins this run",
+   "de": "×2 Münzen diese Runde",
+   "fr": "×2 pièces cette partie",
+   "it": "×2 monete in questa partita",
+   "es": "×2 monedas esta partida",
+   "pt-pt": "×2 moedas nesta partida",
+   "pt-br": "×2 moedas nesta partida",
+   "uk": "×2 монет за забіг"
+  },
+  "room.boosters.team_short": {
+   "en": "+15% trap damage, team",
+   "de": "+15 % Fallenschaden, Team",
+   "fr": "+15 % dégâts des pièges, équipe",
+   "it": "+15% danni trappole, squadra",
+   "es": "+15 % daño de trampas, equipo",
+   "pt-pt": "+15% dano das armadilhas, equipa",
+   "pt-br": "+15% dano das armadilhas, time",
+   "uk": "+15% шкоди пасток, команда"
+  },
+  "room.boosters.team_effect": {
+   "en": "+15% trap damage for the team",
+   "de": "+15 % Fallenschaden fürs Team",
+   "fr": "+15 % de dégâts des pièges pour l'équipe",
+   "it": "+15% danni trappole per la squadra",
+   "es": "+15 % de daño de trampas para el equipo",
+   "pt-pt": "+15% de dano das armadilhas para a equipa",
+   "pt-br": "+15% de dano das armadilhas para o time",
+   "uk": "+15% шкоди пасток для команди"
+  },
+  "room.results.vip_details": {
+   "en": "Details",
+   "de": "Details",
+   "fr": "Détails",
+   "it": "Dettagli",
+   "es": "Detalles",
+   "pt-pt": "Detalhes",
+   "pt-br": "Detalhes",
+   "uk": "Детальніше"
   }
  }
 }
