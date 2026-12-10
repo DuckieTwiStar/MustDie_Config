@@ -1,8 +1,8 @@
 {
   "meta": {
-    "version": "MON-0001",
+    "version": "MON-0002",
     "exported_at": "2026-12-10",
-    "notes": "Каталог монетизації софт-лончу (Агент E, 10.12.2026). Погоджено людиною 10.12. Опис і правила: проєкт claude/monetization-research-2026-12-08.md §8. productId/passId = 0, поки товари не створені в Creator Dashboard. robux — лише запасна ціна для UI, показувати ціну з GetProductInfoAsync. shop_hard.json — стара заглушка, прибрати, коли J переведе магазин на цей файл. Нагороди календаря й лідерборду бустерами тут, бо daily_rewards.json ще не знає kind booster."
+    "notes": "Каталог монетизації софт-лончу (Агент E, 10.12.2026). Погоджено людиною 10.12. Опис і правила: проєкт claude/monetization-research-2026-12-08.md §8. productId/passId = 0, поки товари не створені в Creator Dashboard. robux — лише запасна ціна для UI, показувати ціну з GetProductInfoAsync. shop_hard.json — стара заглушка, прибрати, коли J переведе магазин на цей файл. Нагороди календаря й лідерборду бустерами тут, бо daily_rewards.json ще не знає kind booster. 10.12 (MON-0002): вписано productId/passId з Creator Dashboard (24 продукти + VIP), людина завела за таблицею E; managed pricing вимкнено до етапу 2 J."
   },
   "soft_per_robux": 25,
   "duplicate_compensation": {
@@ -13,7 +13,7 @@
     {
       "id": "starter",
       "kind": "product",
-      "productId": 0,
+      "productId": 3742397913,
       "robux": 99,
       "title": "mon.starter.title",
       "grant": [
@@ -51,7 +51,7 @@
     {
       "id": "explorer",
       "kind": "product",
-      "productId": 0,
+      "productId": 3742399209,
       "robux": 349,
       "title": "mon.explorer.title",
       "grant": [
@@ -91,7 +91,7 @@
     {
       "id": "soft_s",
       "kind": "product",
-      "productId": 0,
+      "productId": 3742399666,
       "robux": 99,
       "title": "mon.soft_s.title",
       "grant": [
@@ -105,7 +105,7 @@
     {
       "id": "soft_m",
       "kind": "product",
-      "productId": 0,
+      "productId": 3742399941,
       "robux": 249,
       "title": "mon.soft_m.title",
       "grant": [
@@ -119,7 +119,7 @@
     {
       "id": "soft_l",
       "kind": "product",
-      "productId": 0,
+      "productId": 3742400243,
       "robux": 499,
       "title": "mon.soft_l.title",
       "grant": [
@@ -133,7 +133,7 @@
     {
       "id": "soft_xl",
       "kind": "product",
-      "productId": 0,
+      "productId": 3742400632,
       "robux": 999,
       "title": "mon.soft_xl.title",
       "grant": [
@@ -147,7 +147,7 @@
     {
       "id": "booster_econ_1",
       "kind": "product",
-      "productId": 0,
+      "productId": 3742401208,
       "robux": 39,
       "title": "mon.booster_econ_1.title",
       "grant": [
@@ -163,7 +163,7 @@
     {
       "id": "booster_econ_3",
       "kind": "product",
-      "productId": 0,
+      "productId": 3742474233,
       "robux": 99,
       "title": "mon.booster_econ_3.title",
       "grant": [
@@ -179,7 +179,7 @@
     {
       "id": "booster_econ_10",
       "kind": "product",
-      "productId": 0,
+      "productId": 3742475306,
       "robux": 299,
       "title": "mon.booster_econ_10.title",
       "grant": [
@@ -195,7 +195,7 @@
     {
       "id": "booster_wisps_1",
       "kind": "product",
-      "productId": 0,
+      "productId": 3742475982,
       "robux": 39,
       "title": "mon.booster_wisps_1.title",
       "grant": [
@@ -211,7 +211,7 @@
     {
       "id": "booster_wisps_3",
       "kind": "product",
-      "productId": 0,
+      "productId": 3742476981,
       "robux": 99,
       "title": "mon.booster_wisps_3.title",
       "grant": [
@@ -227,7 +227,7 @@
     {
       "id": "booster_wisps_10",
       "kind": "product",
-      "productId": 0,
+      "productId": 3742477865,
       "robux": 299,
       "title": "mon.booster_wisps_10.title",
       "grant": [
@@ -243,7 +243,7 @@
     {
       "id": "booster_team_1",
       "kind": "product",
-      "productId": 0,
+      "productId": 3742478672,
       "robux": 49,
       "title": "mon.booster_team_1.title",
       "grant": [
@@ -259,7 +259,7 @@
     {
       "id": "booster_team_3",
       "kind": "product",
-      "productId": 0,
+      "productId": 3742479243,
       "robux": 129,
       "title": "mon.booster_team_3.title",
       "grant": [
@@ -275,7 +275,7 @@
     {
       "id": "booster_team_10",
       "kind": "product",
-      "productId": 0,
+      "productId": 3742479929,
       "robux": 379,
       "title": "mon.booster_team_10.title",
       "grant": [
@@ -291,7 +291,7 @@
     {
       "id": "booster_mix",
       "kind": "product",
-      "productId": 0,
+      "productId": 3742480728,
       "robux": 249,
       "title": "mon.booster_mix.title",
       "grant": [
@@ -316,7 +316,7 @@
     {
       "id": "unlock_bow",
       "kind": "product",
-      "productId": 0,
+      "productId": 3742482888,
       "robux": 25,
       "title": "mon.unlock_bow.title",
       "grant": [
@@ -333,7 +333,7 @@
     {
       "id": "unlock_revolver",
       "kind": "product",
-      "productId": 0,
+      "productId": 3742483971,
       "robux": 49,
       "title": "mon.unlock_revolver.title",
       "grant": [
@@ -350,7 +350,7 @@
     {
       "id": "unlock_shotgun",
       "kind": "product",
-      "productId": 0,
+      "productId": 3742485270,
       "robux": 59,
       "title": "mon.unlock_shotgun.title",
       "grant": [
@@ -367,7 +367,7 @@
     {
       "id": "unlock_tommy",
       "kind": "product",
-      "productId": 0,
+      "productId": 3742486004,
       "robux": 129,
       "title": "mon.unlock_tommy.title",
       "grant": [
@@ -384,7 +384,7 @@
     {
       "id": "unlock_crossbow",
       "kind": "product",
-      "productId": 0,
+      "productId": 3742486716,
       "robux": 159,
       "title": "mon.unlock_crossbow.title",
       "grant": [
@@ -401,7 +401,7 @@
     {
       "id": "unlock_energygun",
       "kind": "product",
-      "productId": 0,
+      "productId": 3742487334,
       "robux": 199,
       "title": "mon.unlock_energygun.title",
       "grant": [
@@ -418,7 +418,7 @@
     {
       "id": "unlock_voodoo",
       "kind": "product",
-      "productId": 0,
+      "productId": 3742487915,
       "robux": 329,
       "title": "mon.unlock_voodoo.title",
       "grant": [
@@ -435,7 +435,7 @@
     {
       "id": "skin_tommy_explorer",
       "kind": "product",
-      "productId": 0,
+      "productId": 3742488730,
       "robux": 149,
       "title": "mon.skin_tommy_explorer.title",
       "grant": [
@@ -452,7 +452,7 @@
     {
       "id": "vip",
       "kind": "pass",
-      "passId": 0,
+      "passId": 2118270812,
       "robux": 299,
       "title": "mon.vip.title",
       "effects": {
