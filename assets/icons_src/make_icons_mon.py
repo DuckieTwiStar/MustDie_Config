@@ -189,11 +189,27 @@ def recolor(body, pairs):
         body = body.replace(f'fill="__{b}__"', f'fill="{b}"')
     return body
 _tommy = base.ICONS["MD_Icon_Weapon_Tommy"]
+TURQ, TURQ_D, JADE, VINE, LEAF = "#2fbfae", "#1f8a80", "#2fae6b", "#3d9a4b", "#5ed36a"
+_TG = '<g transform="rotate(-12 256 256)">'
+def _fret(x, y):
+    d = f"M{x} {y+26} V{y} H{x+26} V{y+18} H{x+10} V{y+10}"
+    return (f'<path d="{d}" fill="none" stroke="{OL}" stroke-width="12" stroke-linecap="square"/>'
+            f'<path d="{d}" fill="none" stroke="{GOLD}" stroke-width="6" stroke-linecap="square"/>')
+def _sun():
+    import math
+    r = "".join(f'<path d="M236 320 L{236+48*math.cos(a):.0f} {320+48*math.sin(a):.0f}" stroke="{GOLD_D}" stroke-width="8"/>' for a in [i*math.pi/4 for i in range(8)])
+    return (f'<circle cx="236" cy="320" r="30" fill="{GOLD}" stroke="{OL}" stroke-width="8"/>' + r
+            + f'<circle cx="236" cy="320" r="18" fill="{TURQ}" stroke="{OL}" stroke-width="6"/><circle cx="231" cy="315" r="5" fill="#ffffff" opacity="0.7"/>')
+def _vine():
+    leaf = lambda x, y, r: f'<ellipse cx="{x}" cy="{y}" rx="17" ry="8" transform="rotate({r} {x} {y})" fill="{LEAF}" stroke="{OL}" stroke-width="5"/>'
+    d = "M120 300 Q150 250 190 236 Q240 220 262 250 Q286 282 330 250 Q370 214 420 214"
+    return (f'<path d="{d}" fill="none" stroke="{OL}" stroke-width="16" stroke-linecap="round"/>'
+            f'<path d="{d}" fill="none" stroke="{VINE}" stroke-width="8" stroke-linecap="round"/>'
+            + leaf(150, 262, -40) + leaf(214, 222, 20) + leaf(300, 270, -20) + leaf(372, 222, 30) + leaf(424, 204, -30))
 NEW["MD_Icon_Skin_TommyExplorer"] = (
-    recolor(_tommy, [(STEEL, GOLD), (STEEL_D, GOLD_D), (BROWN, "#9a3f22"), (WOOD, "#c8552e")])
-    + f'<circle cx="112" cy="404" r="46" {S(KHAKI, 12)}/><circle cx="112" cy="404" r="30" fill="#f1e2b8" stroke="{OL}" stroke-width="6"/>'
-    + f'<path d="M112 378 L122 404 L112 430 L102 404 Z" fill="{RED}" stroke="{OL}" stroke-width="5" stroke-linejoin="round"/>'
-    + sparkle(400, 120, 34, GOLD_L) + sparkle(436, 360, 24) + sparkle(250, 150, 18, GOLD_L))
+    recolor(_tommy, [(STEEL, GOLD), (STEEL_D, TURQ), (BROWN, LEATHER), (WOOD, "#a8602a")])
+    + _TG + _fret(158, 204) + _fret(198, 204) + _fret(238, 204) + _fret(278, 204) + _sun() + _vine() + '</g>'
+    + gem(86, 244, 24, JADE) + sparkle(412, 112, 30, GOLD_L) + sparkle(430, 380, 20))
 
 # ---------- вписати в коло обрізання ----------
 FIT = {"MD_Icon_Booster_Team": 0.84, "MD_Icon_Soft_M": 0.94, "MD_Icon_Soft_XL": 0.9, "MD_Icon_Pass_VIP": 0.9,
