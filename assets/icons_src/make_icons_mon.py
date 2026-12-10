@@ -196,10 +196,11 @@ def _fret(x, y):
     return (f'<path d="{d}" fill="none" stroke="{OL}" stroke-width="12" stroke-linecap="square"/>'
             f'<path d="{d}" fill="none" stroke="{GOLD}" stroke-width="6" stroke-linecap="square"/>')
 def _sun():
-    import math
-    r = "".join(f'<path d="M236 320 L{236+48*math.cos(a):.0f} {320+48*math.sin(a):.0f}" stroke="{GOLD_D}" stroke-width="8"/>' for a in [i*math.pi/4 for i in range(8)])
-    return (f'<circle cx="236" cy="320" r="30" fill="{GOLD}" stroke="{OL}" stroke-width="8"/>' + r
-            + f'<circle cx="236" cy="320" r="18" fill="{TURQ}" stroke="{OL}" stroke-width="6"/><circle cx="231" cy="315" r="5" fill="#ffffff" opacity="0.7"/>')
+    # барабан збоку (диск поперек ствола): бірюзовий з золотими поясами й бічним «сонцем»
+    return (f'<rect x="206" y="262" width="62" height="130" rx="16" fill="{TURQ}" stroke="{OL}" stroke-width="12"/>'
+            f'<rect x="206" y="288" width="62" height="14" fill="{GOLD}" stroke="{OL}" stroke-width="6"/>'
+            f'<rect x="206" y="352" width="62" height="14" fill="{GOLD}" stroke="{OL}" stroke-width="6"/>'
+            f'<circle cx="237" cy="327" r="14" fill="{GOLD}" stroke="{OL}" stroke-width="6"/>')
 def _vine():
     leaf = lambda x, y, r: f'<ellipse cx="{x}" cy="{y}" rx="17" ry="8" transform="rotate({r} {x} {y})" fill="{LEAF}" stroke="{OL}" stroke-width="5"/>'
     d = "M120 300 Q150 250 190 236 Q240 220 262 250 Q286 282 330 250 Q370 214 420 214"

@@ -54,7 +54,7 @@ ICONS["MD_Icon_Weapon_Tommy"] = f'''<g transform="translate(256 256) scale(1.0) 
 <rect x="300" y="196" width="150" height="40" rx="8" {S(STEEL)}/>
 <path d="M332 190 v52 M358 190 v52 M384 190 v52 M410 190 v52" stroke="{OL}" stroke-width="10" stroke-linecap="round"/>
 <rect x="446" y="202" width="26" height="28" rx="5" {S(STEEL_D,10)}/>
-<circle cx="236" cy="320" r="62" {S(STEEL)}/><circle cx="236" cy="320" r="36" {S(STEEL_D,10)}/><circle cx="236" cy="320" r="10" fill="{OL}"/>
+<rect x="208" y="262" width="58" height="128" rx="14" {S(STEEL)}/><path d="M218 300 H256 M218 352 H256" stroke="{OL}" stroke-width="9" stroke-linecap="round"/><rect x="226" y="262" width="22" height="128" fill="{STEEL_D}" opacity="0.6"/>
 <rect x="196" y="262" width="80" height="20" rx="4" {S(STEEL_D,10)}/>
 <path d="M326 272 L350 272 L360 360 Q362 378 344 378 L332 378 Q318 378 318 362 Z" {S(WOOD)}/>
 <path d="M166 270 Q166 316 130 316" fill="none" stroke="{OL}" stroke-width="12" stroke-linecap="round"/>
