@@ -5,6 +5,10 @@
     "notes": "Каталог монетизації софт-лончу (Агент E, 10.12.2026). Погоджено людиною 10.12. Опис і правила: проєкт claude/monetization-research-2026-12-08.md §8. productId/passId = 0, поки товари не створені в Creator Dashboard. robux — лише запасна ціна для UI, показувати ціну з GetProductInfoAsync. shop_hard.json — стара заглушка, прибрати, коли J переведе магазин на цей файл. Нагороди календаря й лідерборду бустерами тут, бо daily_rewards.json ще не знає kind booster."
   },
   "soft_per_robux": 25,
+  "duplicate_compensation": {
+    "rate": "best_soft_pack",
+    "mult": 1.2
+  },
   "products": [
     {
       "id": "starter",
