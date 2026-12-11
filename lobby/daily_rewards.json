@@ -1,4 +1,9 @@
 {
+  "meta": {
+    "version": "MON-0004",
+    "exported_at": "2026-12-11",
+    "note": "Щоденні нагороди. 11.12 (Агент E, рішення Жені): один день — одна нагорода. Дні 2/4/6 — лише бустер (kind Booster: wisps / team / econ, RewardService кладе в профіль Boosters), без софту; дні 3 і 5 софт 200→300 і 400→600; дні 1 і 7 без змін (100, 1000). Софт за тиждень 2650→2000 (≈1% тижневого доходу). VIP ×1.5 діє лише на софт. Бустери віх (6/15/30) — у monetization.calendar_boosters.milestones. icon бустера = іконка продукту booster_<id>_1 з Creator Dashboard (IconImageAssetId)."
+  },
   "milestones": [
     {
       "days": 6,
@@ -38,16 +43,11 @@
         "amount": 100
       },
       {
-        "icon": "rbxassetid://120728741244450",
-        "kind": "SoftCurrency",
-        "title": "lobby.daily.coins",
-        "amount": 150
-      },
-      {
-        "icon": "rbxassetid://120728741244450",
-        "kind": "SoftCurrency",
-        "title": "lobby.daily.coins",
-        "amount": 200
+        "icon": "rbxassetid://137665728165831",
+        "kind": "Booster",
+        "id": "wisps",
+        "title": "mon.booster.wisps",
+        "amount": 1
       },
       {
         "icon": "rbxassetid://120728741244450",
@@ -56,16 +56,24 @@
         "amount": 300
       },
       {
-        "icon": "rbxassetid://120728741244450",
-        "kind": "SoftCurrency",
-        "title": "lobby.daily.coins",
-        "amount": 400
+        "icon": "rbxassetid://89636467619585",
+        "kind": "Booster",
+        "id": "team",
+        "title": "mon.booster.team",
+        "amount": 1
       },
       {
         "icon": "rbxassetid://120728741244450",
         "kind": "SoftCurrency",
         "title": "lobby.daily.coins",
-        "amount": 500
+        "amount": 600
+      },
+      {
+        "icon": "rbxassetid://104083079868217",
+        "kind": "Booster",
+        "id": "econ",
+        "title": "mon.booster.econ",
+        "amount": 1
       },
       {
         "icon": "rbxassetid://120728741244450",

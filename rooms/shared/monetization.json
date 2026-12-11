@@ -1,8 +1,8 @@
 {
   "meta": {
-    "version": "MON-0003",
+    "version": "MON-0004",
     "exported_at": "2026-12-11",
-    "notes": "Каталог монетизації софт-лончу (Агент E, 10.12.2026). Погоджено людиною 10.12. Опис і правила: проєкт claude/monetization-research-2026-12-08.md §8. productId/passId = 0, поки товари не створені в Creator Dashboard. robux — лише запасна ціна для UI, показувати ціну з GetProductInfoAsync. shop_hard.json — стара заглушка, прибрати, коли J переведе магазин на цей файл. Нагороди календаря й лідерборду бустерами тут, бо daily_rewards.json ще не знає kind booster. 10.12 (MON-0002): вписано productId/passId з Creator Dashboard (24 продукти + VIP), людина завела за таблицею E; managed pricing вимкнено до етапу 2 J. 11.12 (MON-0003): приватні сервери ввімкнено в Dashboard (99 R/міс) — кнопка в лобі й підказка «з Plus безкоштовно»; roblox_plus — картка в Крамниці й підказка біля приватного сервера, без спливаючих (claude/roblox-plus-2026-12-11.md)."
+    "notes": "Каталог монетизації софт-лончу (Агент E, 10.12.2026). Погоджено людиною 10.12. Опис і правила: проєкт claude/monetization-research-2026-12-08.md §8. productId/passId = 0, поки товари не створені в Creator Dashboard. robux — лише запасна ціна для UI, показувати ціну з GetProductInfoAsync. shop_hard.json — стара заглушка, прибрати, коли J переведе магазин на цей файл. Нагороди календаря й лідерборду бустерами тут, бо daily_rewards.json ще не знає kind booster. 10.12 (MON-0002): вписано productId/passId з Creator Dashboard (24 продукти + VIP), людина завела за таблицею E; managed pricing вимкнено до етапу 2 J. 11.12 (MON-0003): приватні сервери ввімкнено в Dashboard (99 R/міс) — кнопка в лобі й підказка «з Plus безкоштовно»; roblox_plus — картка в Крамниці й підказка біля приватного сервера, без спливаючих (claude/roblox-plus-2026-12-11.md). 11.12 (MON-0004): бустери днів циклу перенесено в lobby/daily_rewards.json (дні 2/4/6 — лише бустер, без софту); тут лишились бустери віх."
   },
   "soft_per_robux": 25,
   "duplicate_compensation": {
@@ -508,29 +508,6 @@
     }
   },
   "calendar_boosters": {
-    "cycle_days": {
-      "2": [
-        {
-          "kind": "booster",
-          "id": "wisps",
-          "amount": 1
-        }
-      ],
-      "4": [
-        {
-          "kind": "booster",
-          "id": "team",
-          "amount": 1
-        }
-      ],
-      "6": [
-        {
-          "kind": "booster",
-          "id": "econ",
-          "amount": 1
-        }
-      ]
-    },
     "milestones": {
       "6": [
         {
