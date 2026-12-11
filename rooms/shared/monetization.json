@@ -1,8 +1,8 @@
 {
   "meta": {
-    "version": "MON-0002",
-    "exported_at": "2026-12-10",
-    "notes": "Каталог монетизації софт-лончу (Агент E, 10.12.2026). Погоджено людиною 10.12. Опис і правила: проєкт claude/monetization-research-2026-12-08.md §8. productId/passId = 0, поки товари не створені в Creator Dashboard. robux — лише запасна ціна для UI, показувати ціну з GetProductInfoAsync. shop_hard.json — стара заглушка, прибрати, коли J переведе магазин на цей файл. Нагороди календаря й лідерборду бустерами тут, бо daily_rewards.json ще не знає kind booster. 10.12 (MON-0002): вписано productId/passId з Creator Dashboard (24 продукти + VIP), людина завела за таблицею E; managed pricing вимкнено до етапу 2 J."
+    "version": "MON-0003",
+    "exported_at": "2026-12-11",
+    "notes": "Каталог монетизації софт-лончу (Агент E, 10.12.2026). Погоджено людиною 10.12. Опис і правила: проєкт claude/monetization-research-2026-12-08.md §8. productId/passId = 0, поки товари не створені в Creator Dashboard. robux — лише запасна ціна для UI, показувати ціну з GetProductInfoAsync. shop_hard.json — стара заглушка, прибрати, коли J переведе магазин на цей файл. Нагороди календаря й лідерборду бустерами тут, бо daily_rewards.json ще не знає kind booster. 10.12 (MON-0002): вписано productId/passId з Creator Dashboard (24 продукти + VIP), людина завела за таблицею E; managed pricing вимкнено до етапу 2 J. 11.12 (MON-0003): приватні сервери ввімкнено в Dashboard (99 R/міс) — кнопка в лобі й підказка «з Plus безкоштовно»; roblox_plus — картка в Крамниці й підказка біля приватного сервера, без спливаючих (claude/roblox-plus-2026-12-11.md)."
   },
   "soft_per_robux": 25,
   "duplicate_compensation": {
@@ -652,7 +652,9 @@
     ]
   },
   "private_server": {
-    "robux_per_month": 99
+    "robux_per_month": 99,
+    "lobby_button": true,
+    "plus_hint": true
   },
   "rewarded_video": {
     "enabled": false,
@@ -660,5 +662,12 @@
     "daily_limit": 3,
     "min_age": 13,
     "exclusive_with": "econ"
+  },
+  "roblox_plus": {
+    "enabled": true,
+    "shop_card": true,
+    "private_server_hint": true,
+    "hide_for_subscribers": true,
+    "popup": false
   }
 }
