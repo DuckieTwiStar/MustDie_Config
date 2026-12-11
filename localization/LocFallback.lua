@@ -435,6 +435,9 @@ local strings: { [string]: string } = {
 	["mon.weekly.best"] = "Best score: {n}",
 	["mon.weekly.tier"] = "Top {n} reward",
 	["mon.weekly.reset"] = "New week has started · resets in {time}",
+	["lobby.leaderboard.rewards"] = "WEEKLY REWARDS",
+	["lobby.leaderboard.tier"] = "Top {n}",
+	["lobby.podium.title"] = "LAST WEEK'S CHAMPIONS",
 }
 
 return table.freeze(strings)

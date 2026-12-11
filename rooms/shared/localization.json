@@ -4329,6 +4329,36 @@
    "pt-pt": "Nova semana a decorrer · reinicia dentro de {time}",
    "pt-br": "Nova semana começou · reinicia em {time}",
    "uk": "Новий тиждень уже йде · скидання через {time}"
+  },
+  "lobby.leaderboard.rewards": {
+   "en": "WEEKLY REWARDS",
+   "de": "WOCHENBELOHNUNG",
+   "fr": "RÉCOMPENSES DE LA SEMAINE",
+   "it": "PREMI SETTIMANALI",
+   "es": "RECOMPENSAS SEMANALES",
+   "pt-pt": "RECOMPENSAS SEMANAIS",
+   "pt-br": "RECOMPENSAS SEMANAIS",
+   "uk": "НАГОРОДИ ТИЖНЯ"
+  },
+  "lobby.leaderboard.tier": {
+   "en": "Top {n}",
+   "de": "Top {n}",
+   "fr": "Top {n}",
+   "it": "Top {n}",
+   "es": "Top {n}",
+   "pt-pt": "Top {n}",
+   "pt-br": "Top {n}",
+   "uk": "Топ-{n}"
+  },
+  "lobby.podium.title": {
+   "en": "LAST WEEK'S CHAMPIONS",
+   "de": "CHAMPIONS DER LETZTEN WOCHE",
+   "fr": "CHAMPIONS DE LA SEMAINE DERNIÈRE",
+   "it": "CAMPIONI DELLA SCORSA SETTIMANA",
+   "es": "CAMPEONES DE LA SEMANA PASADA",
+   "pt-pt": "CAMPEÕES DA SEMANA PASSADA",
+   "pt-br": "CAMPEÕES DA SEMANA PASSADA",
+   "uk": "ЧЕМПІОНИ МИНУЛОГО ТИЖНЯ"
   }
  }
 }
