@@ -43,6 +43,20 @@ for _f, _k, _t, _s in [
     ("rooms/shared/status_effects.json", "status_effects", "table", "status_effects"),
 ]:
     SPEC.append((_s, _f, _k, _t))
+# лобі й монетизація (з 11.12.2026, Агент E): календар, лідерборд, каталог
+for _f, _k, _t, _s in [
+    ("lobby/daily_rewards.json", "cycles", "cycles", "daily_cycle"),
+    ("lobby/daily_rewards.json", "milestones", "table", "daily_milestones"),
+    ("rooms/shared/monetization.json", "products", "table", "mon_products"),
+    ("rooms/shared/monetization.json", "passes", "table", "mon_passes"),
+    ("rooms/shared/monetization.json", "boosters", "kv", "mon_boosters"),
+    ("rooms/shared/monetization.json", "calendar_boosters", "kv", "mon_calendar_boosters"),
+    ("rooms/shared/monetization.json", "leaderboard_rewards", "kv", "mon_leaderboard_rewards"),
+    ("rooms/shared/monetization.json",
+     ("soft_per_robux", "duplicate_compensation", "booster_rules", "skins",
+      "private_server", "roblox_plus", "rewarded_video"), "kvmulti", "mon_settings"),
+]:
+    SPEC.append((_s, _f, _k, _t))
 for _r in ROOMS:
     for _n, _k, _t in [("room", "room", "kv"), ("zones", "zones", "table"), ("players", "players", "table"),
                        ("waves", "waves", "table"), ("run_rewards", "run_rewards", "kv")]:  # run_rewards кімнати: з BAL-0019
@@ -209,7 +223,15 @@ def export_all():
     seen = set()
     for sheet, f, key, kind in SPEC:
         d = load(f)
-        sheets[sheet] = table_rows(d[key]) if kind == "table" else kv_rows(d[key])
+        if kind == "table":
+            sheets[sheet] = table_rows(d[key])
+        elif kind == "cycles":  # масив циклів, кожен — масив днів: колонки cycle, day + поля нагороди
+            recs = [{"cycle": ci + 1, "day": di + 1, **day} for ci, cyc in enumerate(d[key]) for di, day in enumerate(cyc)]
+            sheets[sheet] = table_rows(recs)
+        elif kind == "kvmulti":  # кілька ключів верхнього рівня на одному листі key/value
+            sheets[sheet] = kv_rows({k: d[k] for k in key if k in d})
+        else:
+            sheets[sheet] = kv_rows(d[key])
         if f not in seen:
             seen.add(f)
             for mk, mv in d.get("meta", {}).items():
@@ -222,7 +244,19 @@ def import_all(sheets, outdir):
     files = {}
     for sheet, f, key, kind in SPEC:
         rows = sheets[sheet]
-        files.setdefault(f, {})[key] = from_table(rows) if kind == "table" else from_kv(rows)
+        part = files.setdefault(f, {})
+        if kind == "table":
+            part[key] = from_table(rows)
+        elif kind == "cycles":
+            cyc = {}
+            for rec in from_table(rows):
+                ci, di = int(rec.pop("cycle")), int(rec.pop("day"))
+                cyc.setdefault(ci, {})[di] = rec
+            part[key] = [[c[di] for di in sorted(c)] for _, c in sorted(cyc.items())]
+        elif kind == "kvmulti":
+            part.update(from_kv(rows))
+        else:
+            part[key] = from_kv(rows)
     metas = {}
     for r in sheets[META_SHEET][1:]:
         metas.setdefault(r[0], {})[r[1]] = r[2]
@@ -237,6 +271,8 @@ def import_all(sheets, outdir):
                 doc["meta"] = {mk: unflatten_value(mv) if not isinstance(mv, str) else mv for mk, mv in metas.get(f, {}).items()}
             elif k in parts:
                 doc[k] = reorder_like(parts[k], orig[k])
+            else:  # ключ без листа (наприклад title лобі) лишається як є
+                doc[k] = orig[k]
         path = os.path.join(outdir, f)
         os.makedirs(os.path.dirname(path), exist_ok=True)
         with open(path, "w", encoding="utf-8") as fh:

@@ -4,6 +4,8 @@ Google Sheets у папці Balance на Диску. Імена: `[MD]Balance_vX
 
 ## Що всередині
 38 листів: README, links, 14 спільних (rules, debug, run_rewards, bots, enemies, weapons_defaults, weapons, weapon_upgrade_types, weapon_upgrades, traps, trap_upgrade_types, trap_upgrades, effect_stats, status_effects), 20 листів кімнат (room1..4 × room, zones, players, waves, run_rewards), waves_summary, meta.
+
+З 11.12.2026 (Агент E) ще 8 листів лобі й монетизації: `daily_cycle` (цикл календаря: рядок = день, колонки cycle, day + нагорода), `daily_milestones` (lobby/daily_rewards.json), `mon_calendar_boosters`, `mon_leaderboard_rewards`, `mon_products`, `mon_passes`, `mon_boosters`, `mon_settings` (rooms/shared/monetization.json; `mon_settings` збирає кілька ключів верхнього рівня: soft_per_robux, duplicate_compensation, booster_rules, skins, private_server, roblox_plus, rewarded_video). Ключі файлу без листа (наприклад `title` у daily_rewards) імпорт бере з git без змін.
 Не входять: template, lobby, items, sounds, leaderboards.
 
 ## Лист curves (діаграми)
