@@ -4269,6 +4269,66 @@
    "pt-pt": "3 de cada potenciador",
    "pt-br": "3 de cada potencializador",
    "uk": "По 3 кожного бустера"
+  },
+  "mon.weekly.title": {
+   "en": "Weekly results",
+   "de": "Wochenergebnis",
+   "fr": "Résultats de la semaine",
+   "it": "Risultati della settimana",
+   "es": "Resultados semanales",
+   "pt-pt": "Resultados da semana",
+   "pt-br": "Resultados da semana",
+   "uk": "Підсумки тижня"
+  },
+  "mon.weekly.week": {
+   "en": "Week {from} – {to}",
+   "de": "Woche {from} – {to}",
+   "fr": "Semaine du {from} au {to}",
+   "it": "Settimana {from} – {to}",
+   "es": "Semana {from} – {to}",
+   "pt-pt": "Semana {from} – {to}",
+   "pt-br": "Semana {from} – {to}",
+   "uk": "Тиждень {from} – {to}"
+  },
+  "mon.weekly.place": {
+   "en": "Your place on the weekly leaderboard",
+   "de": "Dein Platz in der Wochenrangliste",
+   "fr": "Ta place au classement de la semaine",
+   "it": "Il tuo posto nella classifica settimanale",
+   "es": "Tu puesto en la clasificación semanal",
+   "pt-pt": "O teu lugar na classificação semanal",
+   "pt-br": "Sua posição no ranking semanal",
+   "uk": "Твоє місце в тижневому рейтингу"
+  },
+  "mon.weekly.best": {
+   "en": "Best score: {n}",
+   "de": "Bestes Ergebnis: {n}",
+   "fr": "Meilleur score : {n}",
+   "it": "Miglior punteggio: {n}",
+   "es": "Mejor puntuación: {n}",
+   "pt-pt": "Melhor pontuação: {n}",
+   "pt-br": "Melhor pontuação: {n}",
+   "uk": "Найкращий результат: {n}"
+  },
+  "mon.weekly.tier": {
+   "en": "Top {n} reward",
+   "de": "Belohnung Top {n}",
+   "fr": "Récompense Top {n}",
+   "it": "Premio Top {n}",
+   "es": "Recompensa Top {n}",
+   "pt-pt": "Recompensa Top {n}",
+   "pt-br": "Recompensa Top {n}",
+   "uk": "Нагорода Топ-{n}"
+  },
+  "mon.weekly.reset": {
+   "en": "New week has started · resets in {time}",
+   "de": "Neue Woche läuft · Reset in {time}",
+   "fr": "Nouvelle semaine en cours · réinitialisation dans {time}",
+   "it": "Nuova settimana iniziata · reset tra {time}",
+   "es": "Nueva semana en marcha · se reinicia en {time}",
+   "pt-pt": "Nova semana a decorrer · reinicia dentro de {time}",
+   "pt-br": "Nova semana começou · reinicia em {time}",
+   "uk": "Новий тиждень уже йде · скидання через {time}"
   }
  }
 }

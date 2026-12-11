@@ -429,6 +429,12 @@ local strings: { [string]: string } = {
 	["mon.popup.not_now"] = "Not now",
 	["mon.popup.view"] = "View · {price}",
 	["mon.explorer.row_boosters"] = "3 of each booster",
+	["mon.weekly.title"] = "Weekly results",
+	["mon.weekly.week"] = "Week {from} – {to}",
+	["mon.weekly.place"] = "Your place on the weekly leaderboard",
+	["mon.weekly.best"] = "Best score: {n}",
+	["mon.weekly.tier"] = "Top {n} reward",
+	["mon.weekly.reset"] = "New week has started · resets in {time}",
 }
 
 return table.freeze(strings)
