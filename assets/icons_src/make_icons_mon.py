@@ -168,6 +168,19 @@ NEW["MD_Icon_Booster_Mix"] = (
     f'<circle cx="256" cy="256" r="226" fill="#2b2f48" opacity="0.18"/>'
     + mini(JAR, 356, 176, 0.5) + mini(PIG, 160, 178, 0.5) + mini(HORN + buddy(150, GREEN) + buddy(256, BLUE) + buddy(362, ORANGE), 256, 350, 0.52))
 
+
+# ---------- набір бустерів для віх календаря (V-009, 14.12) ----------
+def token(body, cx, cy, r, ring, sc, ox=0, oy=0):
+    return (f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="#ffffff" stroke="{OL}" stroke-width="14"/>'
+            f'<circle cx="{cx}" cy="{cy}" r="{r-14}" fill="none" stroke="{ring}" stroke-width="20"/>'
+            f'<g clip-path="url(#tk{cx}{cy})">' 
+            + mini(body, cx + ox, cy + oy, sc) + '</g>'
+            f'<defs><clipPath id="tk{cx}{cy}"><circle cx="{cx}" cy="{cy}" r="{r-24}"/></clipPath></defs>')
+NEW["MD_Icon_Booster_Set"] = (
+    token(PIG, 150, 184, 128, PINK, 0.46, 0, 6)
+    + token(JAR, 362, 184, 128, "#a35bff", 0.44, 0, 4)
+    + token(HORN, 256, 340, 128, "#ffc93a", 0.5, -12, 40))
+
 # ---------- косметика ----------
 def burst():
     import math
