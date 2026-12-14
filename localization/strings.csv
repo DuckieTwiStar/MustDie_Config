@@ -450,3 +450,6 @@ mon.weekly.reset,New week has started · resets in {time},"Weekly results: foote
 lobby.leaderboard.rewards,WEEKLY REWARDS,Weekly leaderboard board: reward strip title (caps),,WOCHENBELOHNUNG,RÉCOMPENSES DE LA SEMAINE,PREMI SETTIMANALI,RECOMPENSAS SEMANALES,RECOMPENSAS SEMANAIS,RECOMPENSAS SEMANAIS,НАГОРОДИ ТИЖНЯ
 lobby.leaderboard.tier,Top {n},"Weekly leaderboard board: reward chip, {n} = 10 / 100 / 1000 (followed by ×N)",,Top {n},Top {n},Top {n},Top {n},Top {n},Top {n},Топ-{n}
 lobby.podium.title,LAST WEEK'S CHAMPIONS,Lobby podium banner with last week's top 3 (caps),,CHAMPIONS DER LETZTEN WOCHE,CHAMPIONS DE LA SEMAINE DERNIÈRE,CAMPIONI DELLA SCORSA SETTIMANA,CAMPEONES DE LA SEMANA PASADA,CAMPEÕES DA SEMANA PASSADA,CAMPEÕES DA SEMANA PASSADA,ЧЕМПІОНИ МИНУЛОГО ТИЖНЯ
+mon.shop.single,1 booster,Robux Shop booster card: row title for a single booster (×1),,1 Booster,1 booster,1 booster,1 potenciador,1 bónus,1 bônus,1 бустер
+mon.shop.single_desc,For one run,Robux Shop booster card: subtitle under the single booster row,,Für einen Lauf,Pour une partie,Per una partita,Para una partida,Para uma partida,Para uma partida,На один забіг
+mon.shop.save,Save {n}%,"Robux Shop booster card: real per-unit saving of a pack vs singles, {n} = percent",,Spare {n} %,Économise {n} %,Risparmia il {n}%,Ahorra un {n}%,Poupa {n}%,Economize {n}%,Вигода {n}%

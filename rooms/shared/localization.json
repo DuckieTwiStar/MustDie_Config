@@ -4359,6 +4359,36 @@
    "pt-pt": "CAMPEÕES DA SEMANA PASSADA",
    "pt-br": "CAMPEÕES DA SEMANA PASSADA",
    "uk": "ЧЕМПІОНИ МИНУЛОГО ТИЖНЯ"
+  },
+  "mon.shop.single": {
+   "en": "1 booster",
+   "de": "1 Booster",
+   "fr": "1 booster",
+   "it": "1 booster",
+   "es": "1 potenciador",
+   "pt-pt": "1 bónus",
+   "pt-br": "1 bônus",
+   "uk": "1 бустер"
+  },
+  "mon.shop.single_desc": {
+   "en": "For one run",
+   "de": "Für einen Lauf",
+   "fr": "Pour une partie",
+   "it": "Per una partita",
+   "es": "Para una partida",
+   "pt-pt": "Para uma partida",
+   "pt-br": "Para uma partida",
+   "uk": "На один забіг"
+  },
+  "mon.shop.save": {
+   "en": "Save {n}%",
+   "de": "Spare {n} %",
+   "fr": "Économise {n} %",
+   "it": "Risparmia il {n}%",
+   "es": "Ahorra un {n}%",
+   "pt-pt": "Poupa {n}%",
+   "pt-br": "Economize {n}%",
+   "uk": "Вигода {n}%"
   }
  }
 }
