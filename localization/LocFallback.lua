@@ -441,6 +441,9 @@ local strings: { [string]: string } = {
 	["mon.shop.single"] = "1 booster",
 	["mon.shop.single_desc"] = "For one run",
 	["mon.shop.save"] = "Save {n}%",
+	["lobby.daily.milestone"] = "Day {n} milestone",
+	["lobby.daily.boosters_each"] = "+{n} of each: {list}",
+	["mon.gift.boosters_each"] = "Boosters ×{n} each",
 }
 
 return table.freeze(strings)

@@ -4389,6 +4389,36 @@
    "pt-pt": "Poupa {n}%",
    "pt-br": "Economize {n}%",
    "uk": "Вигода {n}%"
+  },
+  "lobby.daily.milestone": {
+   "en": "Day {n} milestone",
+   "de": "Meilenstein: Tag {n}",
+   "fr": "Palier du jour {n}",
+   "it": "Traguardo del giorno {n}",
+   "es": "Hito del día {n}",
+   "pt-pt": "Marco do dia {n}",
+   "pt-br": "Marco do dia {n}",
+   "uk": "Віха {n}-го дня"
+  },
+  "lobby.daily.boosters_each": {
+   "en": "+{n} of each: {list}",
+   "de": "+{n} von jedem: {list}",
+   "fr": "+{n} de chaque : {list}",
+   "it": "+{n} di ciascuno: {list}",
+   "es": "+{n} de cada uno: {list}",
+   "pt-pt": "+{n} de cada: {list}",
+   "pt-br": "+{n} de cada: {list}",
+   "uk": "+{n} кожного: {list}"
+  },
+  "mon.gift.boosters_each": {
+   "en": "Boosters ×{n} each",
+   "de": "Booster: je ×{n}",
+   "fr": "Boosters : ×{n} chacun",
+   "it": "Booster: ×{n} ciascuno",
+   "es": "Potenciadores: ×{n} de cada",
+   "pt-pt": "Bónus: ×{n} de cada",
+   "pt-br": "Bônus: ×{n} de cada",
+   "uk": "Бустери: ×{n} кожного"
   }
  }
 }
