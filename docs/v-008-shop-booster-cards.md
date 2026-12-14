@@ -21,4 +21,4 @@
 - Місце покупки для телеметрії те саме (`store`).
 
 ## Локалізація
-+3 ключі в [MD]Localization (438 рядків): `mon.shop.single`, `mon.shop.single_desc`, `mon.shop.save`. `mon.shop.pack_of` уже є. `LocFallback.lua` оновлено в git — вставити в `Core.Shared.LocFallback` разом з V-005/V-006 і опублікувати Core.
++3 ключі в [MD]Localization (438 рядків): `mon.shop.single`, `mon.shop.single_desc`, `mon.shop.save`. `mon.shop.pack_of` уже є. `LocFallback.lua` оновлено в git — **J** вставляє його в `Core.Shared.LocFallback` (разом з V-005/V-006).
