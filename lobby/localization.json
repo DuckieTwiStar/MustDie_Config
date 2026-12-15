@@ -4429,6 +4429,16 @@
    "pt-pt": "CHEFE",
    "pt-br": "CHEFE",
    "uk": "БОС"
+  },
+  "room.phase.waiting_players": {
+   "en": "WAITING FOR PLAYERS",
+   "de": "WARTE AUF SPIELER",
+   "fr": "EN ATTENTE DE JOUEURS",
+   "it": "IN ATTESA DI GIOCATORI",
+   "es": "ESPERANDO JUGADORES",
+   "pt-pt": "À ESPERA DE JOGADORES",
+   "pt-br": "AGUARDANDO JOGADORES",
+   "uk": "ЧЕКАЄМО ГРАВЦІВ"
   }
  }
 }

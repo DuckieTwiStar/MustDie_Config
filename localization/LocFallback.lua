@@ -445,6 +445,7 @@ local strings: { [string]: string } = {
 	["lobby.daily.boosters_each"] = "+{n} of each: {list}",
 	["mon.gift.boosters_each"] = "Boosters ×{n} each",
 	["room.boss.title"] = "BOSS",
+	["room.phase.waiting_players"] = "WAITING FOR PLAYERS",
 }
 
 return table.freeze(strings)
