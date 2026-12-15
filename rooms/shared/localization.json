@@ -4419,6 +4419,16 @@
    "pt-pt": "Bónus: ×{n} de cada",
    "pt-br": "Bônus: ×{n} de cada",
    "uk": "Бустери: ×{n} кожного"
+  },
+  "room.boss.title": {
+   "en": "BOSS",
+   "de": "BOSS",
+   "fr": "BOSS",
+   "it": "BOSS",
+   "es": "JEFE",
+   "pt-pt": "CHEFE",
+   "pt-br": "CHEFE",
+   "uk": "БОС"
   }
  }
 }
