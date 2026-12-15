@@ -1,8 +1,8 @@
 {
   "meta": {
     "version": "BAL-0020",
-    "exported_at": "2026-11-27",
-    "note": "Правила забігу, гравця, пасток, ворогів і бою, спільні для всіх кімнат; debug: доступ до дебаг-меню BAL-0020 (27.11): enemies.turn_radius 12 → 16 (дуга повороту)."
+    "exported_at": "2026-12-15",
+    "note": "Правила забігу, гравця, пасток, ворогів і бою, спільні для всіх кімнат; debug: доступ до дебаг-меню BAL-0020 (27.11): enemies.turn_radius 12 → 16 (дуга повороту). 15.12 (Агент E, задача J door-timer): run.presence_wait_seconds = 45 — скільки фаза дверей чекає завантаження всього загону (Player.Presence = Connected, pre-roll реклама); intro.door_after_intro = true — таймер фази дверей (door_timer кімнати) стартує після кінця інтро, тож door_timer завжди повністю на вибір зброї й пастки. Код читає після оновлення J (Ж-044+)."
   },
   "rules": {
     "run": {
@@ -14,7 +14,8 @@
       "weapon_select_seconds": 20,
       "weapon_select_delay": 1.5,
       "wave_clear_pause": 15,
-      "wave_clear_timeout": 90
+      "wave_clear_timeout": 90,
+      "presence_wait_seconds": 45
     },
     "player": {
       "walk_speed": 24,
@@ -24,7 +25,8 @@
       "enabled": true,
       "cooldown_hours": 48,
       "every_run": true,
-      "seconds": 14
+      "seconds": 14,
+      "door_after_intro": true
     },
     "traps": {
       "cell_size": 4,
