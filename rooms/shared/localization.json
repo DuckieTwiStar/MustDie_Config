@@ -4439,6 +4439,16 @@
    "pt-pt": "À ESPERA DE JOGADORES",
    "pt-br": "AGUARDANDO JOGADORES",
    "uk": "ЧЕКАЄМО ГРАВЦІВ"
+  },
+  "lobby.coming_soon": {
+   "en": "COMING SOON",
+   "de": "BALD VERFÜGBAR",
+   "fr": "BIENTÔT",
+   "it": "PROSSIMAMENTE",
+   "es": "PRÓXIMAMENTE",
+   "pt-pt": "EM BREVE",
+   "pt-br": "EM BREVE",
+   "uk": "СКОРО"
   }
  }
 }

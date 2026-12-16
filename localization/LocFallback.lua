@@ -113,6 +113,7 @@ local strings: { [string]: string } = {
 	["sys.kick.load_failed"] = "Couldn't load your data. Please try joining again.",
 	["sys.kick.session_ended"] = "Your data session ended. Please join again.",
 	["lobby.portal.room"] = "Room {n}",
+	["lobby.coming_soon"] = "COMING SOON",
 	["lobby.portal.choose_team"] = "Choose your team size",
 	["lobby.portal.team_size"] = "Team size",
 	["lobby.portal.bot"] = "BOT",

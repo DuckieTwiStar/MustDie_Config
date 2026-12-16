@@ -458,3 +458,4 @@ lobby.daily.boosters_each,+{n} of each: {list},"Daily calendar milestone tooltip
 mon.gift.boosters_each,Boosters ×{n} each,"Reward screen title for a booster set (calendar milestone), {n} = count of each",,Booster: je ×{n},Boosters : ×{n} chacun,Booster: ×{n} ciascuno,Potenciadores: ×{n} de cada,Bónus: ×{n} de cada,Bônus: ×{n} de cada,Бустери: ×{n} кожного
 room.boss.title,BOSS,"Room: banner when the boss appears, above the boss name (caps)",,BOSS,BOSS,BOSS,JEFE,CHEFE,CHEFE,БОС
 room.phase.waiting_players,WAITING FOR PLAYERS,"Room HUD: before the door phase, waiting for squad members still loading (the number of players is shown next to it)",,WARTE AUF SPIELER,EN ATTENTE DE JOUEURS,IN ATTESA DI GIOCATORI,ESPERANDO JUGADORES,À ESPERA DE JOGADORES,AGUARDANDO JOGADORES,ЧЕКАЄМО ГРАВЦІВ
+lobby.coming_soon,COMING SOON,Sign on locked bus portals and empty weapon showcases,,BALD VERFÜGBAR,BIENTÔT,PROSSIMAMENTE,PRÓXIMAMENTE,EM BREVE,EM BREVE,СКОРО
